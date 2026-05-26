@@ -1,0 +1,118 @@
+=== Solution ===
+Total distance: 1027.89
+Cargo moved: 103
+Routes count: 4
+Location quantities left: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -7, -5, -8, -7, -8, -5, -8, -8, -5, -8, -8, -5, -7, -8, -5, -5, -8, -8, -7, -9, -2, -9, -1, -6]
+----------------
+Route 0:
+Vehicle ID: 0
+Capacity: 5
+Vehicle range: 200
+Range left: 25.32
+  stop   0: loc=2     change=0     avail_cap=5    
+  stop   1: loc=3     change=5     avail_cap=0    
+           dist from previous: 4.58
+  stop   2: loc=24    change=-5    avail_cap=5    
+           dist from previous: 37.55
+  stop   3: loc=2     change=5     avail_cap=0    
+           dist from previous: 41.87
+  stop   4: loc=19    change=-5    avail_cap=5    
+           dist from previous: 28.72
+  stop   5: loc=2     change=3     avail_cap=2    
+           dist from previous: 28.72
+  stop   6: loc=21    change=-3    avail_cap=5    
+           dist from previous: 33.24
+----------------
+Route 1:
+Vehicle ID: 1
+Capacity: 8
+Vehicle range: 200
+Range left: 0.44999695
+  stop   0: loc=8     change=0     avail_cap=8    
+  stop   1: loc=1     change=7     avail_cap=1    
+           dist from previous: 19.13
+  stop   2: loc=27    change=-7    avail_cap=8    
+           dist from previous: 8.60
+  stop   3: loc=9     change=8     avail_cap=0    
+           dist from previous: 14.35
+  stop   4: loc=30    change=-8    avail_cap=8    
+           dist from previous: 24.08
+  stop   5: loc=11    change=8     avail_cap=0    
+           dist from previous: 25.16
+  stop   6: loc=36    change=-8    avail_cap=8    
+           dist from previous: 20.90
+  stop   7: loc=15    change=5     avail_cap=3    
+           dist from previous: 21.00
+  stop   8: loc=39    change=-5    avail_cap=8    
+           dist from previous: 16.40
+  stop   9: loc=6     change=3     avail_cap=5    
+           dist from previous: 20.25
+  stop  10: loc=18    change=-3    avail_cap=8    
+           dist from previous: 29.68
+----------------
+Route 2:
+Vehicle ID: 2
+Capacity: 10
+Vehicle range: 300
+Range left: 34.160004
+  stop   0: loc=16    change=0     avail_cap=10   
+  stop   1: loc=5     change=10    avail_cap=0    
+           dist from previous: 16.49
+  stop   2: loc=29    change=-10   avail_cap=10   
+           dist from previous: 19.44
+  stop   3: loc=10    change=7     avail_cap=3    
+           dist from previous: 29.22
+  stop   4: loc=31    change=-7    avail_cap=10   
+           dist from previous: 10.25
+  stop   5: loc=17    change=3     avail_cap=7    
+           dist from previous: 24.60
+  stop   6: loc=34    change=-3    avail_cap=10   
+           dist from previous: 11.45
+  stop   7: loc=8     change=2     avail_cap=8    
+           dist from previous: 36.63
+  stop   8: loc=22    change=-2    avail_cap=10   
+           dist from previous: 25.30
+  stop   9: loc=5     change=1     avail_cap=9    
+           dist from previous: 15.84
+  stop  10: loc=37    change=-1    avail_cap=10   
+           dist from previous: 21.98
+  stop  11: loc=11    change=1     avail_cap=9    
+           dist from previous: 22.56
+  stop  12: loc=35    change=-1    avail_cap=10   
+           dist from previous: 32.08
+----------------
+Route 3:
+Vehicle ID: 3
+Capacity: 15
+Vehicle range: 400
+Range left: 12.180031
+  stop   0: loc=24    change=0     avail_cap=15   
+  stop   1: loc=14    change=10    avail_cap=5    
+           dist from previous: 10.39
+  stop   2: loc=23    change=-10   avail_cap=15   
+           dist from previous: 14.32
+  stop   3: loc=4     change=4     avail_cap=11   
+           dist from previous: 34.19
+  stop   4: loc=37    change=-4    avail_cap=15   
+           dist from previous: 3.61
+  stop   5: loc=0     change=8     avail_cap=7    
+           dist from previous: 24.25
+  stop   6: loc=26    change=-8    avail_cap=15   
+           dist from previous: 8.06
+  stop   7: loc=3     change=5     avail_cap=10   
+           dist from previous: 18.06
+  stop   8: loc=28    change=-5    avail_cap=15   
+           dist from previous: 33.97
+  stop   9: loc=9     change=2     avail_cap=13   
+           dist from previous: 38.30
+  stop  10: loc=21    change=-2    avail_cap=15   
+           dist from previous: 27.66
+  stop  11: loc=7     change=4     avail_cap=11   
+           dist from previous: 30.48
+  stop  12: loc=34    change=-4    avail_cap=15   
+           dist from previous: 42.21
+  stop  13: loc=12    change=2     avail_cap=13   
+           dist from previous: 34.00
+  stop  14: loc=24    change=-2    avail_cap=15   
+           dist from previous: 68.32
+----------------

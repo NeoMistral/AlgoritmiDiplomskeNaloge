@@ -1,0 +1,1964 @@
+=== Solution ===
+Total distance: 7909.94
+Cargo moved: 4440
+Routes count: 10
+Location quantities left: [-9, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 0, 0, -6, 0, 0, 0, 0, 0, 0, -3, 0, -7, -2, 0, 5, -1, 4, 0, 0, 0, 0, 0, 11, 0, 3, 0, 0, 0, 4, 0, 0, 0, 5, 0, 0, 0, 0, 0, 1, 0, 5, 0, 0, 0, 0, -10, -8, 0, 0, 0, 0, 2, 0, 2, 0, -8, 11, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, -8, 10, 0, 0, -9, -9, -10, 0, 0, 0, -11, -9, -1, 0, 0, 0, 8, 3, 0, 0, 0, 0, 5, 6, 0, 0, 0, 0, 0, 0, -4, -10, 0, 0, -2, 0, 0, 0, -1, 0, -4, 4, -2, 0, -5, 0, 0, 0, 0, 9, 5, 0, 0, 0, 5, -4, 4, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 10, 9, 0, -12, -7, 4, 6, 0, 0, 0, 0, 0, 0, 8, 0, -5, -3, 4, 0, 0, 0, 0, 0, 0, -11, 1, 0, 0, 0, -9, 0, -4, 0, -3, 9, 0, -7, 0, 0, -1, 2, 9, -3, 0, 0, 0, -3, -4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 12, 0, 0, 0, 5, 0, 0, 0, 0, -3, 0, -2, -11, 0, 1, 0, 0, -2, 0, 0, -9, 0, -5, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 7, -2, 0, -8, -3, -3, 0, 0, 0, 0, 0, 0, 0, 0, 0, -4, 0, 0, 1, 9, 0, 5, 4, 0, 0, -7, -7, -4, 10, 0, 7, 0, 2, 8, 7, 0, -2, 0, 0, 0, -10, 0, 12, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 2, 0, 0, -1, 4, 0, 0, 0, 0, 0, 1, -2, 0, 0, -6, 0, 0, 0, 0, 0, 0, 0, 2, 0, 3, 0, 0, 5, 0, -3, 0, -11, 0, 0, 0, 8, 4, -3, 0, 3, -1, 0, 0, 0, 0, 0, 0, 0, 6, -10, 0, 0, 0, 0, 12, 3, 3, 0, 12, -5, 0, -2, 0, 0, -3, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, -2, 0, 0, 8, 1, 0, 0, 0, 0, 6, 0, 0, 2, 0, 0, -6, -3, 0, -4, 0, 0, 0, 0, 0, -4, -5, 0, 0, 0, 0, 8, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -3, 0, 0, 0, 0, -3, 0, -6, 10, -3, 1, 0, 9, 0, 9, 0, 0, -1, 0, 0, 0, 0, -3, -5, 0, 0, -12, -7, 0, -4, 0, -11, 0, 0, 0, 0, 0, 5, 0, 0, 0, 0, 0, 0, 0, -8, 0, 0, -3, 0, 0, -3, 0, 0, -5, -3, 0, 0, 2, 0, 0, 0, 4, 0, 0, 0, -5, 0, 0, 10, 0, -8, 12, 0, 0, 0, 0, 1, 0, 0, 0, -4, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 9, 0, 0, -5, -10, 0, 0, 0, -7, 13, -10, 0, 0, 0, 0, 0, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -10, 1, 0, 0, 0, 0, 9, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 12, 10, 0, -10, 0, 0, 7, 0, -2, 0, -2, 0, 0, 5, 0, -12, 0, 0, 0, 0, -2, 4, 0, 0, 3, -13, 0, 0, 0, 0, 7, 0, 0, 0, -10, 0, 0, 0, 10, 7, 0, 0, 0, 0, -6, 0, -5, 4, 0, 4, 0, 0, 5, 1, 0, 0, 9, 3, -9, 2, 0, -8, 13, 0, 12, 0, 1, -2, -1, -1, 0, 0, -2, 0, -11, 0, -7, 0, 0, 0, 0, 0, -1, 0, -5, 4, 0, 6, 0, 0, -12, 0, 0, 0, 5, 0, 0, 0, -8, 0, 0, -9, 5, 0, 0, 0, 1, 0, -6, 5, 0, 0, 0, 2, 0, 0, 0, 0, -6, 0, 0, -3, 0, 4, -2, -9, 8, 0, 0, 1, 0, 0, 0, 0, 3, 1, 0, 0, 0, 0, -3, -4, -13, 3, 0, 0, -3, 10, 0, 0, 0, 0, -12, 13, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, -3, 0, 0, 0, -1, -4, 0, 0, 0, 0, 0, 4, 0, 1, 12, 2, 0, -5, 0, -10, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 13, 0, 0, 0, 0, -4, 0, 3, 4, 0, 0, 14, 0, 0, 0, 0, 0, 0, -8, 0, 4, 0, 0, 3, 0, 8, 0, 0, 3, 1, 0, 0, 0, -8, 0, 0, 0, 0, 0, 0, 0, 0, 11, 0, 7, 0, 4, 0, 11, 0, 0, 2, 12, 0, -1, 0, 0, 0, 0, 0, 6, 5, 0, 0, 0, 0, 0, 6, 0, 10, 0, 6, 0, 0, -11, 0, 0, 0, -4, 0, 0, 0, 2, 0, 7, 0, 5, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, 0, 3, -9, 0, -2, 0, 0, 0, 0, -7, 0, -13, 3, -3, 0, 0, 0, 6, 0, 0, -3, -10, 0, 0, -13, 2, 0, 0, 0, 8, -2, 2, 0, 0, 1, 0, 0, 0, 0, 0, 6, 4, 2, 0, -6, 0, 0, 5, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 2, 0, 0, 2, 0, 0, -10, 0, 0, 0, 0, -5, -8, 0, 7, 0, 0, 0, 0, 0, 0, -5, -3, 0, 8, 0, 0, 0, 4, 13, -11, -2, 3, -13, -2, -2, 0, 0, 0, 7, 0, 0, 0, -4, 0, 0, 9, 0, 0, 0, 2, 0, 0, 0, 0, 5, 0, 0, 0, 0, 0, 0, 2, 11, 0, 0, 7, -2, 5, -4, 2, 9, 0, 0, 0, 0, 0, 0, -6, 8, 0, 0, 0, 5, 0, 0, 2, -3, 0]
+----------------
+Route 0:
+Vehicle ID: 0
+Capacity: 21
+Vehicle range: 789.74304
+Range left: 0.7629261
+  stop   0: loc=962   change=0     avail_cap=21   
+  stop   1: loc=996   change=6     avail_cap=15   
+           dist from previous: 7.68
+  stop   2: loc=43    change=12    avail_cap=3    
+           dist from previous: 7.50
+  stop   3: loc=502   change=-15   avail_cap=18   
+           dist from previous: 3.00
+  stop   4: loc=168   change=18    avail_cap=0    
+           dist from previous: 17.02
+  stop   5: loc=501   change=-19   avail_cap=19   
+           dist from previous: 4.83
+  stop   6: loc=993   change=2     avail_cap=17   
+           dist from previous: 16.76
+  stop   7: loc=820   change=4     avail_cap=13   
+           dist from previous: 3.46
+  stop   8: loc=787   change=7     avail_cap=6    
+           dist from previous: 2.43
+  stop   9: loc=23    change=-15   avail_cap=21   
+           dist from previous: 5.43
+  stop  10: loc=486   change=18    avail_cap=3    
+           dist from previous: 6.93
+  stop  11: loc=18    change=-16   avail_cap=19   
+           dist from previous: 2.83
+  stop  12: loc=515   change=13    avail_cap=6    
+           dist from previous: 21.70
+  stop  13: loc=450   change=-13   avail_cap=19   
+           dist from previous: 9.72
+  stop  14: loc=330   change=2     avail_cap=17   
+           dist from previous: 13.13
+  stop  15: loc=720   change=13    avail_cap=4    
+           dist from previous: 12.55
+  stop  16: loc=276   change=-2    avail_cap=6    
+           dist from previous: 5.57
+  stop  17: loc=401   change=-7    avail_cap=13   
+           dist from previous: 8.64
+  stop  18: loc=868   change=-4    avail_cap=17   
+           dist from previous: 4.73
+  stop  19: loc=853   change=17    avail_cap=0    
+           dist from previous: 26.16
+  stop  20: loc=350   change=-17   avail_cap=17   
+           dist from previous: 1.46
+  stop  21: loc=741   change=17    avail_cap=0    
+           dist from previous: 7.68
+  stop  22: loc=167   change=-17   avail_cap=17   
+           dist from previous: 1.74
+  stop  23: loc=383   change=12    avail_cap=5    
+           dist from previous: 13.91
+  stop  24: loc=142   change=-2    avail_cap=7    
+           dist from previous: 6.61
+  stop  25: loc=167   change=-3    avail_cap=10   
+           dist from previous: 7.83
+  stop  26: loc=104   change=-7    avail_cap=17   
+           dist from previous: 4.22
+  stop  27: loc=80    change=17    avail_cap=0    
+           dist from previous: 20.98
+  stop  28: loc=414   change=-11   avail_cap=11   
+           dist from previous: 2.98
+  stop  29: loc=725   change=-6    avail_cap=17   
+           dist from previous: 4.25
+  stop  30: loc=915   change=2     avail_cap=15   
+           dist from previous: 33.57
+  stop  31: loc=579   change=6     avail_cap=9    
+           dist from previous: 9.57
+  stop  32: loc=827   change=1     avail_cap=8    
+           dist from previous: 8.10
+  stop  33: loc=917   change=-9    avail_cap=17   
+           dist from previous: 7.45
+  stop  34: loc=827   change=17    avail_cap=0    
+           dist from previous: 7.45
+  stop  35: loc=229   change=-17   avail_cap=17   
+           dist from previous: 4.54
+  stop  36: loc=928   change=7     avail_cap=10   
+           dist from previous: 10.18
+  stop  37: loc=984   change=10    avail_cap=0    
+           dist from previous: 3.18
+  stop  38: loc=81    change=-17   avail_cap=17   
+           dist from previous: 2.92
+  stop  39: loc=212   change=17    avail_cap=0    
+           dist from previous: 13.02
+  stop  40: loc=647   change=-13   avail_cap=13   
+           dist from previous: 3.81
+  stop  41: loc=212   change=3     avail_cap=10   
+           dist from previous: 3.81
+  stop  42: loc=571   change=-3    avail_cap=13   
+           dist from previous: 6.11
+  stop  43: loc=571   change=-4    avail_cap=17   
+           dist from previous: 0.00
+  stop  44: loc=641   change=6     avail_cap=11   
+           dist from previous: 5.26
+  stop  45: loc=208   change=-6    avail_cap=17   
+           dist from previous: 12.68
+  stop  46: loc=952   change=9     avail_cap=8    
+           dist from previous: 3.31
+  stop  47: loc=835   change=5     avail_cap=3    
+           dist from previous: 5.76
+  stop  48: loc=11    change=-15   avail_cap=18   
+           dist from previous: 3.82
+  stop  49: loc=499   change=17    avail_cap=1    
+           dist from previous: 17.36
+  stop  50: loc=825   change=-17   avail_cap=18   
+           dist from previous: 2.20
+  stop  51: loc=627   change=18    avail_cap=0    
+           dist from previous: 7.31
+  stop  52: loc=681   change=-9    avail_cap=9    
+           dist from previous: 4.54
+  stop  53: loc=804   change=-9    avail_cap=18   
+           dist from previous: 1.79
+  stop  54: loc=539   change=18    avail_cap=0    
+           dist from previous: 11.76
+  stop  55: loc=528   change=-9    avail_cap=9    
+           dist from previous: 4.00
+  stop  56: loc=806   change=6     avail_cap=3    
+           dist from previous: 4.17
+  stop  57: loc=539   change=2     avail_cap=1    
+           dist from previous: 0.60
+  stop  58: loc=317   change=-8    avail_cap=9    
+           dist from previous: 6.11
+  stop  59: loc=317   change=-9    avail_cap=18   
+           dist from previous: 0.00
+  stop  60: loc=924   change=18    avail_cap=0    
+           dist from previous: 24.50
+  stop  61: loc=14    change=-6    avail_cap=6    
+           dist from previous: 13.93
+  stop  62: loc=588   change=-5    avail_cap=11   
+           dist from previous: 1.89
+  stop  63: loc=616   change=-7    avail_cap=18   
+           dist from previous: 11.52
+  stop  64: loc=413   change=14    avail_cap=4    
+           dist from previous: 17.00
+  stop  65: loc=808   change=1     avail_cap=3    
+           dist from previous: 3.32
+  stop  66: loc=192   change=-1    avail_cap=4    
+           dist from previous: 9.37
+  stop  67: loc=192   change=-2    avail_cap=6    
+           dist from previous: 0.00
+  stop  68: loc=986   change=-12   avail_cap=18   
+           dist from previous: 5.77
+  stop  69: loc=156   change=10    avail_cap=8    
+           dist from previous: 35.26
+  stop  70: loc=621   change=-13   avail_cap=21   
+           dist from previous: 4.02
+  stop  71: loc=960   change=5     avail_cap=16   
+           dist from previous: 30.45
+  stop  72: loc=303   change=-3    avail_cap=19   
+           dist from previous: 1.37
+  stop  73: loc=706   change=17    avail_cap=2    
+           dist from previous: 7.68
+  stop  74: loc=228   change=-12   avail_cap=14   
+           dist from previous: 4.99
+  stop  75: loc=644   change=-6    avail_cap=20   
+           dist from previous: 6.85
+  stop  76: loc=48    change=2     avail_cap=18   
+           dist from previous: 1.87
+  stop  77: loc=481   change=-2    avail_cap=20   
+           dist from previous: 7.09
+  stop  78: loc=111   change=16    avail_cap=4    
+           dist from previous: 7.84
+  stop  79: loc=454   change=-6    avail_cap=10   
+           dist from previous: 6.17
+  stop  80: loc=481   change=-11   avail_cap=21   
+           dist from previous: 10.07
+  stop  81: loc=510   change=15    avail_cap=6    
+           dist from previous: 11.23
+  stop  82: loc=770   change=-8    avail_cap=14   
+           dist from previous: 3.05
+  stop  83: loc=390   change=-7    avail_cap=21   
+           dist from previous: 2.36
+  stop  84: loc=33    change=5     avail_cap=16   
+           dist from previous: 5.69
+  stop  85: loc=723   change=9     avail_cap=7    
+           dist from previous: 11.54
+  stop  86: loc=298   change=4     avail_cap=3    
+           dist from previous: 7.38
+  stop  87: loc=219   change=-18   avail_cap=21   
+           dist from previous: 0.98
+  stop  88: loc=573   change=12    avail_cap=9    
+           dist from previous: 8.69
+  stop  89: loc=219   change=-1    avail_cap=10   
+           dist from previous: 8.69
+  stop  90: loc=592   change=-8    avail_cap=18   
+           dist from previous: 3.93
+  stop  91: loc=175   change=-3    avail_cap=21   
+           dist from previous: 8.27
+  stop  92: loc=870   change=18    avail_cap=3    
+           dist from previous: 9.92
+  stop  93: loc=205   change=-5    avail_cap=8    
+           dist from previous: 1.92
+  stop  94: loc=290   change=-10   avail_cap=18   
+           dist from previous: 4.25
+  stop  95: loc=584   change=-3    avail_cap=21   
+           dist from previous: 6.57
+  stop  96: loc=636   change=14    avail_cap=7    
+           dist from previous: 1.17
+  stop  97: loc=584   change=-13   avail_cap=20   
+           dist from previous: 1.17
+  stop  98: loc=227   change=-1    avail_cap=21   
+           dist from previous: 14.17
+  stop  99: loc=834   change=8     avail_cap=13   
+           dist from previous: 3.88
+  stop 100: loc=667   change=12    avail_cap=1    
+           dist from previous: 5.52
+  stop 101: loc=91    change=-20   avail_cap=21   
+           dist from previous: 1.53
+----------------
+Route 1:
+Vehicle ID: 1
+Capacity: 23
+Vehicle range: 744.6876
+Range left: 0.08748913
+  stop   0: loc=468   change=0     avail_cap=23   
+  stop   1: loc=931   change=18    avail_cap=5    
+           dist from previous: 4.06
+  stop   2: loc=536   change=-2    avail_cap=7    
+           dist from previous: 7.42
+  stop   3: loc=810   change=-2    avail_cap=9    
+           dist from previous: 6.99
+  stop   4: loc=754   change=-8    avail_cap=17   
+           dist from previous: 6.14
+  stop   5: loc=127   change=15    avail_cap=2    
+           dist from previous: 13.59
+  stop   6: loc=152   change=-14   avail_cap=16   
+           dist from previous: 4.86
+  stop   7: loc=985   change=14    avail_cap=2    
+           dist from previous: 11.49
+  stop   8: loc=248   change=-11   avail_cap=13   
+           dist from previous: 4.07
+  stop   9: loc=380   change=-9    avail_cap=22   
+           dist from previous: 2.35
+  stop  10: loc=738   change=5     avail_cap=17   
+           dist from previous: 6.65
+  stop  11: loc=966   change=8     avail_cap=9    
+           dist from previous: 11.30
+  stop  12: loc=482   change=-13   avail_cap=22   
+           dist from previous: 2.52
+  stop  13: loc=794   change=16    avail_cap=6    
+           dist from previous: 10.09
+  stop  14: loc=721   change=-15   avail_cap=21   
+           dist from previous: 0.90
+  stop  15: loc=418   change=18    avail_cap=3    
+           dist from previous: 4.49
+  stop  16: loc=39    change=-19   avail_cap=22   
+           dist from previous: 2.43
+  stop  17: loc=796   change=15    avail_cap=7    
+           dist from previous: 9.34
+  stop  18: loc=497   change=-8    avail_cap=15   
+           dist from previous: 1.53
+  stop  19: loc=461   change=-8    avail_cap=23   
+           dist from previous: 5.41
+  stop  20: loc=346   change=4     avail_cap=19   
+           dist from previous: 6.86
+  stop  21: loc=346   change=4     avail_cap=15   
+           dist from previous: 0.00
+  stop  22: loc=386   change=4     avail_cap=11   
+           dist from previous: 10.48
+  stop  23: loc=469   change=6     avail_cap=5    
+           dist from previous: 3.90
+  stop  24: loc=109   change=-14   avail_cap=19   
+           dist from previous: 4.47
+  stop  25: loc=386   change=10    avail_cap=9    
+           dist from previous: 5.88
+  stop  26: loc=749   change=9     avail_cap=0    
+           dist from previous: 23.61
+  stop  27: loc=782   change=-2    avail_cap=2    
+           dist from previous: 4.43
+  stop  28: loc=679   change=-7    avail_cap=9    
+           dist from previous: 2.63
+  stop  29: loc=660   change=9     avail_cap=0    
+           dist from previous: 2.08
+  stop  30: loc=850   change=-14   avail_cap=14   
+           dist from previous: 5.58
+  stop  31: loc=349   change=14    avail_cap=0    
+           dist from previous: 5.97
+  stop  32: loc=742   change=-14   avail_cap=14   
+           dist from previous: 1.20
+  stop  33: loc=45    change=14    avail_cap=0    
+           dist from previous: 25.65
+  stop  34: loc=82    change=-13   avail_cap=13   
+           dist from previous: 4.31
+  stop  35: loc=503   change=-2    avail_cap=15   
+           dist from previous: 2.04
+  stop  36: loc=474   change=5     avail_cap=10   
+           dist from previous: 10.18
+  stop  37: loc=470   change=-5    avail_cap=15   
+           dist from previous: 3.71
+  stop  38: loc=474   change=15    avail_cap=0    
+           dist from previous: 3.71
+  stop  39: loc=325   change=-12   avail_cap=12   
+           dist from previous: 3.53
+  stop  40: loc=416   change=-3    avail_cap=15   
+           dist from previous: 3.30
+  stop  41: loc=37    change=10    avail_cap=5    
+           dist from previous: 1.85
+  stop  42: loc=949   change=-9    avail_cap=14   
+           dist from previous: 1.13
+  stop  43: loc=898   change=10    avail_cap=4    
+           dist from previous: 6.56
+  stop  44: loc=505   change=-10   avail_cap=14   
+           dist from previous: 5.46
+  stop  45: loc=177   change=4     avail_cap=10   
+           dist from previous: 4.38
+  stop  46: loc=505   change=-4    avail_cap=14   
+           dist from previous: 4.38
+  stop  47: loc=177   change=7     avail_cap=7    
+           dist from previous: 4.38
+  stop  48: loc=969   change=6     avail_cap=1    
+           dist from previous: 1.45
+  stop  49: loc=531   change=-6    avail_cap=7    
+           dist from previous: 10.69
+  stop  50: loc=78    change=-14   avail_cap=21   
+           dist from previous: 8.05
+  stop  51: loc=639   change=16    avail_cap=5    
+           dist from previous: 12.76
+  stop  52: loc=629   change=-18   avail_cap=23   
+           dist from previous: 5.18
+  stop  53: loc=384   change=14    avail_cap=9    
+           dist from previous: 6.08
+  stop  54: loc=724   change=9     avail_cap=0    
+           dist from previous: 4.52
+  stop  55: loc=858   change=-20   avail_cap=20   
+           dist from previous: 4.61
+  stop  56: loc=67    change=14    avail_cap=6    
+           dist from previous: 19.78
+  stop  57: loc=823   change=-9    avail_cap=15   
+           dist from previous: 6.48
+  stop  58: loc=664   change=15    avail_cap=0    
+           dist from previous: 14.23
+  stop  59: loc=699   change=-19   avail_cap=19   
+           dist from previous: 11.11
+  stop  60: loc=658   change=9     avail_cap=10   
+           dist from previous: 15.69
+  stop  61: loc=323   change=-7    avail_cap=17   
+           dist from previous: 4.70
+  stop  62: loc=852   change=2     avail_cap=15   
+           dist from previous: 12.55
+  stop  63: loc=439   change=-5    avail_cap=20   
+           dist from previous: 10.01
+  stop  64: loc=757   change=3     avail_cap=17   
+           dist from previous: 4.34
+  stop  65: loc=129   change=10    avail_cap=7    
+           dist from previous: 10.51
+  stop  66: loc=718   change=-12   avail_cap=19   
+           dist from previous: 8.66
+  stop  67: loc=311   change=11    avail_cap=8    
+           dist from previous: 7.29
+  stop  68: loc=828   change=2     avail_cap=6    
+           dist from previous: 3.80
+  stop  69: loc=194   change=6     avail_cap=0    
+           dist from previous: 6.94
+  stop  70: loc=145   change=-14   avail_cap=14   
+           dist from previous: 5.54
+  stop  71: loc=817   change=13    avail_cap=1    
+           dist from previous: 12.37
+  stop  72: loc=995   change=-11   avail_cap=12   
+           dist from previous: 8.40
+  stop  73: loc=549   change=-3    avail_cap=15   
+           dist from previous: 8.02
+  stop  74: loc=166   change=4     avail_cap=11   
+           dist from previous: 4.91
+  stop  75: loc=830   change=3     avail_cap=8    
+           dist from previous: 6.62
+  stop  76: loc=964   change=5     avail_cap=3    
+           dist from previous: 14.35
+  stop  77: loc=906   change=2     avail_cap=1    
+           dist from previous: 5.13
+  stop  78: loc=26    change=-3    avail_cap=4    
+           dist from previous: 3.40
+  stop  79: loc=947   change=-14   avail_cap=18   
+           dist from previous: 4.44
+  stop  80: loc=964   change=8     avail_cap=10   
+           dist from previous: 9.61
+  stop  81: loc=442   change=10    avail_cap=0    
+           dist from previous: 11.21
+  stop  82: loc=492   change=-14   avail_cap=14   
+           dist from previous: 6.01
+  stop  83: loc=906   change=14    avail_cap=0    
+           dist from previous: 17.20
+  stop  84: loc=26    change=-14   avail_cap=14   
+           dist from previous: 3.40
+  stop  85: loc=20    change=14    avail_cap=0    
+           dist from previous: 26.28
+  stop  86: loc=602   change=-12   avail_cap=12   
+           dist from previous: 1.07
+  stop  87: loc=955   change=-10   avail_cap=22   
+           dist from previous: 9.27
+  stop  88: loc=31    change=20    avail_cap=2    
+           dist from previous: 12.23
+  stop  89: loc=117   change=-13   avail_cap=15   
+           dist from previous: 0.87
+  stop  90: loc=953   change=-3    avail_cap=18   
+           dist from previous: 9.64
+  stop  91: loc=727   change=14    avail_cap=4    
+           dist from previous: 18.92
+  stop  92: loc=456   change=-12   avail_cap=16   
+           dist from previous: 3.92
+  stop  93: loc=415   change=8     avail_cap=8    
+           dist from previous: 3.68
+  stop  94: loc=857   change=7     avail_cap=1    
+           dist from previous: 5.56
+  stop  95: loc=963   change=-10   avail_cap=11   
+           dist from previous: 7.03
+  stop  96: loc=875   change=-3    avail_cap=14   
+           dist from previous: 9.83
+  stop  97: loc=875   change=-4    avail_cap=18   
+           dist from previous: 0.00
+  stop  98: loc=76    change=14    avail_cap=4    
+           dist from previous: 19.34
+  stop  99: loc=747   change=-10   avail_cap=14   
+           dist from previous: 8.66
+  stop 100: loc=902   change=12    avail_cap=2    
+           dist from previous: 4.04
+  stop 101: loc=746   change=2     avail_cap=0    
+           dist from previous: 11.00
+  stop 102: loc=40    change=-19   avail_cap=19   
+           dist from previous: 4.94
+  stop 103: loc=429   change=-4    avail_cap=23   
+           dist from previous: 0.99
+----------------
+Route 2:
+Vehicle ID: 2
+Capacity: 26
+Vehicle range: 723.97974
+Range left: 1.1097851
+  stop   0: loc=562   change=0     avail_cap=26   
+  stop   1: loc=468   change=12    avail_cap=14   
+           dist from previous: 6.90
+  stop   2: loc=716   change=-9    avail_cap=23   
+           dist from previous: 20.36
+  stop   3: loc=936   change=-3    avail_cap=26   
+           dist from previous: 9.14
+  stop   4: loc=811   change=11    avail_cap=15   
+           dist from previous: 9.17
+  stop   5: loc=859   change=13    avail_cap=2    
+           dist from previous: 11.24
+  stop   6: loc=417   change=-10   avail_cap=12   
+           dist from previous: 1.94
+  stop   7: loc=936   change=-3    avail_cap=15   
+           dist from previous: 2.77
+  stop   8: loc=936   change=-9    avail_cap=24   
+           dist from previous: 0.00
+  stop   9: loc=983   change=3     avail_cap=21   
+           dist from previous: 14.19
+  stop  10: loc=546   change=1     avail_cap=20   
+           dist from previous: 1.39
+  stop  11: loc=983   change=5     avail_cap=15   
+           dist from previous: 1.39
+  stop  12: loc=443   change=6     avail_cap=9    
+           dist from previous: 2.83
+  stop  13: loc=552   change=-12   avail_cap=21   
+           dist from previous: 5.46
+  stop  14: loc=243   change=8     avail_cap=13   
+           dist from previous: 6.21
+  stop  15: loc=970   change=1     avail_cap=12   
+           dist from previous: 4.09
+  stop  16: loc=1     change=-14   avail_cap=26   
+           dist from previous: 7.58
+  stop  17: loc=546   change=13    avail_cap=13   
+           dist from previous: 12.48
+  stop  18: loc=17    change=4     avail_cap=9    
+           dist from previous: 6.27
+  stop  19: loc=17    change=3     avail_cap=6    
+           dist from previous: 0.00
+  stop  20: loc=370   change=-3    avail_cap=9    
+           dist from previous: 6.85
+  stop  21: loc=74    change=9     avail_cap=0    
+           dist from previous: 4.22
+  stop  22: loc=370   change=-13   avail_cap=13   
+           dist from previous: 4.22
+  stop  23: loc=702   change=-13   avail_cap=26   
+           dist from previous: 1.31
+  stop  24: loc=74    change=9     avail_cap=17   
+           dist from previous: 3.34
+  stop  25: loc=181   change=12    avail_cap=5    
+           dist from previous: 3.06
+  stop  26: loc=504   change=-19   avail_cap=24   
+           dist from previous: 5.39
+  stop  27: loc=150   change=16    avail_cap=8    
+           dist from previous: 22.65
+  stop  28: loc=643   change=-16   avail_cap=24   
+           dist from previous: 13.04
+  stop  29: loc=749   change=10    avail_cap=14   
+           dist from previous: 27.82
+  stop  30: loc=147   change=10    avail_cap=4    
+           dist from previous: 16.68
+  stop  31: loc=776   change=-18   avail_cap=22   
+           dist from previous: 20.85
+  stop  32: loc=722   change=20    avail_cap=2    
+           dist from previous: 9.15
+  stop  33: loc=756   change=-10   avail_cap=12   
+           dist from previous: 2.37
+  stop  34: loc=988   change=-12   avail_cap=24   
+           dist from previous: 2.21
+  stop  35: loc=758   change=7     avail_cap=17   
+           dist from previous: 11.19
+  stop  36: loc=771   change=2     avail_cap=15   
+           dist from previous: 5.63
+  stop  37: loc=519   change=4     avail_cap=11   
+           dist from previous: 27.13
+  stop  38: loc=346   change=10    avail_cap=1    
+           dist from previous: 12.47
+  stop  39: loc=87    change=-13   avail_cap=14   
+           dist from previous: 6.85
+  stop  40: loc=541   change=11    avail_cap=3    
+           dist from previous: 20.09
+  stop  41: loc=170   change=-19   avail_cap=22   
+           dist from previous: 11.02
+  stop  42: loc=638   change=17    avail_cap=5    
+           dist from previous: 37.06
+  stop  43: loc=949   change=-10   avail_cap=15   
+           dist from previous: 7.74
+  stop  44: loc=416   change=-7    avail_cap=22   
+           dist from previous: 1.12
+  stop  45: loc=991   change=14    avail_cap=8    
+           dist from previous: 36.43
+  stop  46: loc=596   change=-2    avail_cap=10   
+           dist from previous: 12.78
+  stop  47: loc=554   change=-7    avail_cap=17   
+           dist from previous: 4.77
+  stop  48: loc=308   change=-9    avail_cap=26   
+           dist from previous: 7.37
+  stop  49: loc=712   change=10    avail_cap=16   
+           dist from previous: 13.23
+  stop  50: loc=204   change=-8    avail_cap=24   
+           dist from previous: 7.84
+  stop  51: loc=943   change=9     avail_cap=15   
+           dist from previous: 41.06
+  stop  52: loc=331   change=6     avail_cap=9    
+           dist from previous: 9.56
+  stop  53: loc=83    change=2     avail_cap=7    
+           dist from previous: 6.43
+  stop  54: loc=411   change=-13   avail_cap=20   
+           dist from previous: 13.38
+  stop  55: loc=260   change=15    avail_cap=5    
+           dist from previous: 11.56
+  stop  56: loc=642   change=-18   avail_cap=23   
+           dist from previous: 8.10
+  stop  57: loc=790   change=9     avail_cap=14   
+           dist from previous: 18.38
+  stop  58: loc=538   change=1     avail_cap=13   
+           dist from previous: 3.74
+  stop  59: loc=320   change=6     avail_cap=7    
+           dist from previous: 17.28
+  stop  60: loc=72    change=2     avail_cap=5    
+           dist from previous: 10.59
+  stop  61: loc=601   change=2     avail_cap=3    
+           dist from previous: 24.63
+  stop  62: loc=197   change=-13   avail_cap=16   
+           dist from previous: 21.48
+  stop  63: loc=306   change=4     avail_cap=12   
+           dist from previous: 28.24
+  stop  64: loc=688   change=-14   avail_cap=26   
+           dist from previous: 19.15
+----------------
+Route 3:
+Vehicle ID: 3
+Capacity: 16
+Vehicle range: 733.38403
+Range left: 1.2440634
+  stop   0: loc=376   change=0     avail_cap=16   
+  stop   1: loc=65    change=9     avail_cap=7    
+           dist from previous: 15.46
+  stop   2: loc=795   change=5     avail_cap=2    
+           dist from previous: 3.52
+  stop   3: loc=929   change=-14   avail_cap=16   
+           dist from previous: 6.18
+  stop   4: loc=801   change=2     avail_cap=14   
+           dist from previous: 10.68
+  stop   5: loc=789   change=2     avail_cap=12   
+           dist from previous: 8.15
+  stop   6: loc=244   change=11    avail_cap=1    
+           dist from previous: 8.06
+  stop   7: loc=711   change=-15   avail_cap=16   
+           dist from previous: 3.55
+  stop   8: loc=362   change=13    avail_cap=3    
+           dist from previous: 10.30
+  stop   9: loc=615   change=-13   avail_cap=16   
+           dist from previous: 7.55
+  stop  10: loc=928   change=10    avail_cap=6    
+           dist from previous: 10.61
+  stop  11: loc=928   change=1     avail_cap=5    
+           dist from previous: 0.00
+  stop  12: loc=81    change=-1    avail_cap=6    
+           dist from previous: 5.26
+  stop  13: loc=805   change=6     avail_cap=0    
+           dist from previous: 12.17
+  stop  14: loc=946   change=-16   avail_cap=16   
+           dist from previous: 4.62
+  stop  15: loc=328   change=6     avail_cap=10   
+           dist from previous: 11.95
+  stop  16: loc=236   change=4     avail_cap=6    
+           dist from previous: 2.91
+  stop  17: loc=328   change=3     avail_cap=3    
+           dist from previous: 2.91
+  stop  18: loc=604   change=3     avail_cap=0    
+           dist from previous: 10.36
+  stop  19: loc=342   change=-10   avail_cap=10   
+           dist from previous: 8.47
+  stop  20: loc=927   change=10    avail_cap=0    
+           dist from previous: 11.98
+  stop  21: loc=376   change=-16   avail_cap=16   
+           dist from previous: 2.90
+  stop  22: loc=341   change=16    avail_cap=0    
+           dist from previous: 15.16
+  stop  23: loc=211   change=-8    avail_cap=8    
+           dist from previous: 1.85
+  stop  24: loc=401   change=-8    avail_cap=16   
+           dist from previous: 5.69
+  stop  25: loc=27    change=16    avail_cap=0    
+           dist from previous: 10.40
+  stop  26: loc=729   change=-16   avail_cap=16   
+           dist from previous: 11.51
+  stop  27: loc=360   change=16    avail_cap=0    
+           dist from previous: 8.99
+  stop  28: loc=462   change=-10   avail_cap=10   
+           dist from previous: 6.63
+  stop  29: loc=105   change=-6    avail_cap=16   
+           dist from previous: 2.79
+  stop  30: loc=508   change=3     avail_cap=13   
+           dist from previous: 15.34
+  stop  31: loc=296   change=-3    avail_cap=16   
+           dist from previous: 3.56
+  stop  32: loc=420   change=16    avail_cap=0    
+           dist from previous: 6.03
+  stop  33: loc=296   change=-13   avail_cap=13   
+           dist from previous: 6.03
+  stop  34: loc=345   change=-3    avail_cap=16   
+           dist from previous: 13.77
+  stop  35: loc=765   change=16    avail_cap=0    
+           dist from previous: 5.93
+  stop  36: loc=779   change=-16   avail_cap=16   
+           dist from previous: 5.15
+  stop  37: loc=696   change=16    avail_cap=0    
+           dist from previous: 39.85
+  stop  38: loc=350   change=-3    avail_cap=3    
+           dist from previous: 11.63
+  stop  39: loc=403   change=-2    avail_cap=5    
+           dist from previous: 15.63
+  stop  40: loc=66    change=-11   avail_cap=16   
+           dist from previous: 7.01
+  stop  41: loc=582   change=10    avail_cap=6    
+           dist from previous: 15.43
+  stop  42: loc=66    change=-5    avail_cap=11   
+           dist from previous: 15.43
+  stop  43: loc=921   change=-1    avail_cap=12   
+           dist from previous: 12.88
+  stop  44: loc=99    change=-4    avail_cap=16   
+           dist from previous: 6.65
+  stop  45: loc=49    change=14    avail_cap=2    
+           dist from previous: 52.37
+  stop  46: loc=424   change=-14   avail_cap=16   
+           dist from previous: 27.13
+  stop  47: loc=826   change=10    avail_cap=6    
+           dist from previous: 19.40
+  stop  48: loc=710   change=-6    avail_cap=12   
+           dist from previous: 17.08
+  stop  49: loc=887   change=-2    avail_cap=14   
+           dist from previous: 7.46
+  stop  50: loc=594   change=-1    avail_cap=15   
+           dist from previous: 16.83
+  stop  51: loc=987   change=15    avail_cap=0    
+           dist from previous: 11.61
+  stop  52: loc=132   change=-11   avail_cap=11   
+           dist from previous: 21.06
+  stop  53: loc=614   change=4     avail_cap=7    
+           dist from previous: 15.01
+  stop  54: loc=75    change=2     avail_cap=5    
+           dist from previous: 5.53
+  stop  55: loc=318   change=5     avail_cap=0    
+           dist from previous: 3.98
+  stop  56: loc=108   change=-11   avail_cap=11   
+           dist from previous: 8.35
+  stop  57: loc=146   change=7     avail_cap=4    
+           dist from previous: 10.42
+  stop  58: loc=108   change=-3    avail_cap=7    
+           dist from previous: 10.42
+  stop  59: loc=421   change=-1    avail_cap=8    
+           dist from previous: 9.21
+  stop  60: loc=295   change=-3    avail_cap=11   
+           dist from previous: 3.89
+  stop  61: loc=295   change=-5    avail_cap=16   
+           dist from previous: 0.00
+  stop  62: loc=42    change=10    avail_cap=6    
+           dist from previous: 30.21
+  stop  63: loc=661   change=-6    avail_cap=12   
+           dist from previous: 21.59
+  stop  64: loc=375   change=-2    avail_cap=14   
+           dist from previous: 30.66
+  stop  65: loc=352   change=-2    avail_cap=16   
+           dist from previous: 9.00
+----------------
+Route 4:
+Vehicle ID: 4
+Capacity: 29
+Vehicle range: 812.09656
+Range left: 0.29644394
+  stop   0: loc=581   change=0     avail_cap=29   
+  stop   1: loc=155   change=16    avail_cap=13   
+           dist from previous: 9.27
+  stop   2: loc=153   change=-10   avail_cap=23   
+           dist from previous: 2.76
+  stop   3: loc=239   change=-2    avail_cap=25   
+           dist from previous: 3.51
+  stop   4: loc=581   change=-4    avail_cap=29   
+           dist from previous: 9.13
+  stop   5: loc=406   change=11    avail_cap=18   
+           dist from previous: 18.30
+  stop   6: loc=189   change=5     avail_cap=13   
+           dist from previous: 9.04
+  stop   7: loc=466   change=-16   avail_cap=29   
+           dist from previous: 1.51
+  stop   8: loc=189   change=10    avail_cap=19   
+           dist from previous: 1.51
+  stop   9: loc=165   change=8     avail_cap=11   
+           dist from previous: 16.39
+  stop  10: loc=367   change=5     avail_cap=6    
+           dist from previous: 4.47
+  stop  11: loc=951   change=3     avail_cap=3    
+           dist from previous: 0.90
+  stop  12: loc=540   change=-16   avail_cap=19   
+           dist from previous: 4.88
+  stop  13: loc=909   change=11    avail_cap=8    
+           dist from previous: 8.18
+  stop  14: loc=472   change=-19   avail_cap=27   
+           dist from previous: 5.39
+  stop  15: loc=387   change=18    avail_cap=9    
+           dist from previous: 5.54
+  stop  16: loc=871   change=-14   avail_cap=23   
+           dist from previous: 3.25
+  stop  17: loc=842   change=14    avail_cap=9    
+           dist from previous: 26.25
+  stop  18: loc=900   change=-10   avail_cap=19   
+           dist from previous: 3.80
+  stop  19: loc=351   change=-8    avail_cap=27   
+           dist from previous: 8.43
+  stop  20: loc=144   change=16    avail_cap=11   
+           dist from previous: 21.47
+  stop  21: loc=908   change=-5    avail_cap=16   
+           dist from previous: 5.91
+  stop  22: loc=157   change=-9    avail_cap=25   
+           dist from previous: 12.88
+  stop  23: loc=268   change=2     avail_cap=23   
+           dist from previous: 3.93
+  stop  24: loc=112   change=4     avail_cap=19   
+           dist from previous: 11.65
+  stop  25: loc=606   change=6     avail_cap=13   
+           dist from previous: 11.60
+  stop  26: loc=781   change=-14   avail_cap=27   
+           dist from previous: 4.82
+  stop  27: loc=435   change=18    avail_cap=9    
+           dist from previous: 30.70
+  stop  28: loc=258   change=-6    avail_cap=15   
+           dist from previous: 2.66
+  stop  29: loc=771   change=6     avail_cap=9    
+           dist from previous: 3.45
+  stop  30: loc=365   change=5     avail_cap=4    
+           dist from previous: 14.73
+  stop  31: loc=683   change=2     avail_cap=2    
+           dist from previous: 16.05
+  stop  32: loc=324   change=-13   avail_cap=15   
+           dist from previous: 6.97
+  stop  33: loc=234   change=-12   avail_cap=27   
+           dist from previous: 22.80
+  stop  34: loc=519   change=8     avail_cap=19   
+           dist from previous: 22.80
+  stop  35: loc=24    change=9     avail_cap=10   
+           dist from previous: 5.92
+  stop  36: loc=792   change=-17   avail_cap=27   
+           dist from previous: 5.82
+  stop  37: loc=207   change=17    avail_cap=10   
+           dist from previous: 16.02
+  stop  38: loc=291   change=-17   avail_cap=27   
+           dist from previous: 9.75
+  stop  39: loc=329   change=15    avail_cap=12   
+           dist from previous: 22.51
+  stop  40: loc=310   change=-6    avail_cap=18   
+           dist from previous: 3.70
+  stop  41: loc=357   change=-9    avail_cap=27   
+           dist from previous: 3.03
+  stop  42: loc=264   change=14    avail_cap=13   
+           dist from previous: 5.32
+  stop  43: loc=333   change=-14   avail_cap=27   
+           dist from previous: 3.59
+  stop  44: loc=186   change=6     avail_cap=21   
+           dist from previous: 7.00
+  stop  45: loc=17    change=3     avail_cap=18   
+           dist from previous: 9.72
+  stop  46: loc=17    change=6     avail_cap=12   
+           dist from previous: 0.00
+  stop  47: loc=63    change=-6    avail_cap=18   
+           dist from previous: 3.57
+  stop  48: loc=412   change=7     avail_cap=11   
+           dist from previous: 5.16
+  stop  49: loc=417   change=-9    avail_cap=20   
+           dist from previous: 9.60
+  stop  50: loc=970   change=13    avail_cap=7    
+           dist from previous: 13.93
+  stop  51: loc=148   change=6     avail_cap=1    
+           dist from previous: 3.76
+  stop  52: loc=560   change=-19   avail_cap=20   
+           dist from previous: 5.02
+  stop  53: loc=73    change=19    avail_cap=1    
+           dist from previous: 8.36
+  stop  54: loc=791   change=-10   avail_cap=11   
+           dist from previous: 2.32
+  stop  55: loc=460   change=-9    avail_cap=20   
+           dist from previous: 5.24
+  stop  56: loc=92    change=20    avail_cap=0    
+           dist from previous: 5.64
+  stop  57: loc=919   change=-8    avail_cap=8    
+           dist from previous: 5.25
+  stop  58: loc=535   change=-11   avail_cap=19   
+           dist from previous: 6.64
+  stop  59: loc=129   change=6     avail_cap=13   
+           dist from previous: 8.54
+  stop  60: loc=691   change=-16   avail_cap=29   
+           dist from previous: 4.31
+  stop  61: loc=611   change=12    avail_cap=17   
+           dist from previous: 23.55
+  stop  62: loc=611   change=1     avail_cap=16   
+           dist from previous: 0.00
+  stop  63: loc=476   change=-1    avail_cap=17   
+           dist from previous: 16.38
+  stop  64: loc=377   change=-12   avail_cap=29   
+           dist from previous: 3.62
+  stop  65: loc=775   change=15    avail_cap=14   
+           dist from previous: 26.33
+  stop  66: loc=775   change=1     avail_cap=13   
+           dist from previous: 0.00
+  stop  67: loc=457   change=13    avail_cap=0    
+           dist from previous: 0.73
+  stop  68: loc=563   change=-14   avail_cap=14   
+           dist from previous: 6.12
+  stop  69: loc=187   change=-15   avail_cap=29   
+           dist from previous: 12.85
+  stop  70: loc=331   change=3     avail_cap=26   
+           dist from previous: 41.12
+  stop  71: loc=201   change=-3    avail_cap=29   
+           dist from previous: 15.99
+  stop  72: loc=819   change=13    avail_cap=16   
+           dist from previous: 7.42
+  stop  73: loc=312   change=-13   avail_cap=29   
+           dist from previous: 4.66
+  stop  74: loc=520   change=5     avail_cap=24   
+           dist from previous: 11.77
+  stop  75: loc=790   change=4     avail_cap=20   
+           dist from previous: 9.39
+  stop  76: loc=51    change=8     avail_cap=12   
+           dist from previous: 2.82
+  stop  77: loc=910   change=3     avail_cap=9    
+           dist from previous: 3.50
+  stop  78: loc=890   change=-15   avail_cap=24   
+           dist from previous: 5.10
+  stop  79: loc=538   change=7     avail_cap=17   
+           dist from previous: 5.63
+  stop  80: loc=538   change=7     avail_cap=10   
+           dist from previous: 0.00
+  stop  81: loc=433   change=-7    avail_cap=17   
+           dist from previous: 1.21
+  stop  82: loc=220   change=12    avail_cap=5    
+           dist from previous: 9.13
+  stop  83: loc=751   change=-16   avail_cap=21   
+           dist from previous: 3.08
+  stop  84: loc=926   change=11    avail_cap=10   
+           dist from previous: 4.44
+  stop  85: loc=423   change=-17   avail_cap=27   
+           dist from previous: 7.06
+  stop  86: loc=777   change=16    avail_cap=11   
+           dist from previous: 14.05
+  stop  87: loc=337   change=-6    avail_cap=17   
+           dist from previous: 8.39
+  stop  88: loc=785   change=-12   avail_cap=29   
+           dist from previous: 9.92
+  stop  89: loc=72    change=4     avail_cap=25   
+           dist from previous: 13.42
+  stop  90: loc=119   change=8     avail_cap=17   
+           dist from previous: 7.09
+  stop  91: loc=790   change=1     avail_cap=16   
+           dist from previous: 7.44
+  stop  92: loc=79    change=-13   avail_cap=29   
+           dist from previous: 14.94
+----------------
+Route 5:
+Vehicle ID: 5
+Capacity: 15
+Vehicle range: 789.7849
+Range left: 0.505002
+  stop   0: loc=617   change=0     avail_cap=15   
+  stop   1: loc=979   change=15    avail_cap=0    
+           dist from previous: 3.15
+  stop   2: loc=912   change=-11   avail_cap=11   
+           dist from previous: 8.32
+  stop   3: loc=617   change=1     avail_cap=10   
+           dist from previous: 6.29
+  stop   4: loc=693   change=-1    avail_cap=11   
+           dist from previous: 10.25
+  stop   5: loc=693   change=-4    avail_cap=15   
+           dist from previous: 0.00
+  stop   6: loc=726   change=14    avail_cap=1    
+           dist from previous: 6.58
+  stop   7: loc=484   change=1     avail_cap=0    
+           dist from previous: 6.28
+  stop   8: loc=814   change=-1    avail_cap=1    
+           dist from previous: 5.19
+  stop   9: loc=814   change=-13   avail_cap=14   
+           dist from previous: 0.00
+  stop  10: loc=732   change=11    avail_cap=3    
+           dist from previous: 6.78
+  stop  11: loc=409   change=-11   avail_cap=14   
+           dist from previous: 2.07
+  stop  12: loc=409   change=-1    avail_cap=15   
+           dist from previous: 0.00
+  stop  13: loc=570   change=6     avail_cap=9    
+           dist from previous: 4.81
+  stop  14: loc=471   change=9     avail_cap=0    
+           dist from previous: 8.86
+  stop  15: loc=976   change=-15   avail_cap=15   
+           dist from previous: 5.59
+  stop  16: loc=617   change=9     avail_cap=6    
+           dist from previous: 12.06
+  stop  17: loc=814   change=-3    avail_cap=9    
+           dist from previous: 17.33
+  stop  18: loc=409   change=-1    avail_cap=10   
+           dist from previous: 8.85
+  stop  19: loc=818   change=-5    avail_cap=15   
+           dist from previous: 0.95
+  stop  20: loc=570   change=8     avail_cap=7    
+           dist from previous: 4.61
+  stop  21: loc=818   change=-8    avail_cap=15   
+           dist from previous: 4.61
+  stop  22: loc=938   change=6     avail_cap=9    
+           dist from previous: 10.46
+  stop  23: loc=601   change=6     avail_cap=3    
+           dist from previous: 2.57
+  stop  24: loc=601   change=1     avail_cap=2    
+           dist from previous: 0.00
+  stop  25: loc=47    change=-1    avail_cap=3    
+           dist from previous: 4.53
+  stop  26: loc=938   change=3     avail_cap=0    
+           dist from previous: 3.20
+  stop  27: loc=47    change=-9    avail_cap=9    
+           dist from previous: 3.20
+  stop  28: loc=343   change=4     avail_cap=5    
+           dist from previous: 7.92
+  stop  29: loc=254   change=5     avail_cap=0    
+           dist from previous: 2.86
+  stop  30: loc=122   change=-15   avail_cap=15   
+           dist from previous: 10.01
+  stop  31: loc=343   change=15    avail_cap=0    
+           dist from previous: 12.08
+  stop  32: loc=10    change=-12   avail_cap=12   
+           dist from previous: 7.41
+  stop  33: loc=162   change=-3    avail_cap=15   
+           dist from previous: 4.27
+  stop  34: loc=506   change=2     avail_cap=13   
+           dist from previous: 4.68
+  stop  35: loc=102   change=12    avail_cap=1    
+           dist from previous: 9.64
+  stop  36: loc=396   change=-14   avail_cap=15   
+           dist from previous: 2.42
+  stop  37: loc=306   change=10    avail_cap=5    
+           dist from previous: 15.30
+  stop  38: loc=992   change=5     avail_cap=0    
+           dist from previous: 9.43
+  stop  39: loc=98    change=-15   avail_cap=15   
+           dist from previous: 2.28
+  stop  40: loc=506   change=15    avail_cap=0    
+           dist from previous: 11.34
+  stop  41: loc=422   change=-15   avail_cap=15   
+           dist from previous: 5.45
+  stop  42: loc=72    change=14    avail_cap=1    
+           dist from previous: 11.17
+  stop  43: loc=339   change=-3    avail_cap=4    
+           dist from previous: 1.95
+  stop  44: loc=393   change=-7    avail_cap=11   
+           dist from previous: 4.96
+  stop  45: loc=119   change=11    avail_cap=0    
+           dist from previous: 2.24
+  stop  46: loc=301   change=-6    avail_cap=6    
+           dist from previous: 10.49
+  stop  47: loc=485   change=-4    avail_cap=10   
+           dist from previous: 6.65
+  stop  48: loc=209   change=-1    avail_cap=11   
+           dist from previous: 1.76
+  stop  49: loc=500   change=-4    avail_cap=15   
+           dist from previous: 11.83
+  stop  50: loc=763   change=15    avail_cap=0    
+           dist from previous: 7.76
+  stop  51: loc=391   change=-4    avail_cap=4    
+           dist from previous: 7.50
+  stop  52: loc=750   change=-2    avail_cap=6    
+           dist from previous: 9.30
+  stop  53: loc=728   change=-9    avail_cap=15   
+           dist from previous: 3.09
+  stop  54: loc=907   change=15    avail_cap=0    
+           dist from previous: 10.86
+  stop  55: loc=391   change=-15   avail_cap=15   
+           dist from previous: 1.58
+  stop  56: loc=425   change=15    avail_cap=0    
+           dist from previous: 2.80
+  stop  57: loc=379   change=-7    avail_cap=7    
+           dist from previous: 8.16
+  stop  58: loc=200   change=7     avail_cap=0    
+           dist from previous: 9.77
+  stop  59: loc=373   change=-7    avail_cap=7    
+           dist from previous: 8.30
+  stop  60: loc=287   change=-8    avail_cap=15   
+           dist from previous: 6.24
+  stop  61: loc=93    change=13    avail_cap=2    
+           dist from previous: 5.90
+  stop  62: loc=373   change=-7    avail_cap=9    
+           dist from previous: 0.46
+  stop  63: loc=287   change=-1    avail_cap=10   
+           dist from previous: 6.24
+  stop  64: loc=201   change=-5    avail_cap=15   
+           dist from previous: 7.64
+  stop  65: loc=184   change=15    avail_cap=0    
+           dist from previous: 25.08
+  stop  66: loc=840   change=-6    avail_cap=6    
+           dist from previous: 4.64
+  stop  67: loc=694   change=-5    avail_cap=11   
+           dist from previous: 1.79
+  stop  68: loc=622   change=-4    avail_cap=15   
+           dist from previous: 3.32
+  stop  69: loc=735   change=7     avail_cap=8    
+           dist from previous: 4.06
+  stop  70: loc=768   change=3     avail_cap=5    
+           dist from previous: 4.56
+  stop  71: loc=975   change=5     avail_cap=0    
+           dist from previous: 2.96
+  stop  72: loc=226   change=-15   avail_cap=15   
+           dist from previous: 6.57
+  stop  73: loc=960   change=15    avail_cap=0    
+           dist from previous: 19.14
+  stop  74: loc=303   change=-15   avail_cap=15   
+           dist from previous: 1.37
+  stop  75: loc=684   change=15    avail_cap=0    
+           dist from previous: 11.44
+  stop  76: loc=733   change=-10   avail_cap=10   
+           dist from previous: 7.70
+  stop  77: loc=728   change=-3    avail_cap=13   
+           dist from previous: 9.83
+  stop  78: loc=209   change=-2    avail_cap=15   
+           dist from previous: 13.71
+  stop  79: loc=320   change=11    avail_cap=4    
+           dist from previous: 15.02
+  stop  80: loc=891   change=-6    avail_cap=10   
+           dist from previous: 10.26
+  stop  81: loc=976   change=-5    avail_cap=15   
+           dist from previous: 8.97
+  stop  82: loc=532   change=13    avail_cap=2    
+           dist from previous: 14.18
+  stop  83: loc=275   change=-10   avail_cap=12   
+           dist from previous: 27.83
+  stop  84: loc=335   change=-3    avail_cap=15   
+           dist from previous: 10.62
+  stop  85: loc=994   change=15    avail_cap=0    
+           dist from previous: 23.82
+  stop  86: loc=169   change=-15   avail_cap=15   
+           dist from previous: 3.81
+  stop  87: loc=961   change=15    avail_cap=0    
+           dist from previous: 4.32
+  stop  88: loc=169   change=-2    avail_cap=2    
+           dist from previous: 4.32
+  stop  89: loc=179   change=-3    avail_cap=5    
+           dist from previous: 7.46
+  stop  90: loc=475   change=-10   avail_cap=15   
+           dist from previous: 6.96
+  stop  91: loc=121   change=14    avail_cap=1    
+           dist from previous: 2.62
+  stop  92: loc=475   change=-1    avail_cap=2    
+           dist from previous: 2.62
+  stop  93: loc=368   change=-10   avail_cap=12   
+           dist from previous: 6.07
+  stop  94: loc=666   change=7     avail_cap=5    
+           dist from previous: 7.36
+  stop  95: loc=335   change=-7    avail_cap=12   
+           dist from previous: 4.91
+  stop  96: loc=335   change=-3    avail_cap=15   
+           dist from previous: 0.00
+  stop  97: loc=878   change=15    avail_cap=0    
+           dist from previous: 24.48
+  stop  98: loc=884   change=-12   avail_cap=12   
+           dist from previous: 17.75
+  stop  99: loc=456   change=-1    avail_cap=13   
+           dist from previous: 11.56
+  stop 100: loc=963   change=-2    avail_cap=15   
+           dist from previous: 7.60
+  stop 101: loc=687   change=2     avail_cap=13   
+           dist from previous: 22.24
+  stop 102: loc=151   change=4     avail_cap=9    
+           dist from previous: 5.93
+  stop 103: loc=934   change=9     avail_cap=0    
+           dist from previous: 12.57
+  stop 104: loc=297   change=-15   avail_cap=15   
+           dist from previous: 11.55
+----------------
+Route 6:
+Vehicle ID: 6
+Capacity: 20
+Vehicle range: 872.4989
+Range left: 2.818883
+  stop   0: loc=166   change=0     avail_cap=20   
+  stop   1: loc=347   change=15    avail_cap=5    
+           dist from previous: 5.09
+  stop   2: loc=769   change=-10   avail_cap=15   
+           dist from previous: 3.34
+  stop   3: loc=29    change=-5    avail_cap=20   
+           dist from previous: 1.73
+  stop   4: loc=886   change=18    avail_cap=2    
+           dist from previous: 20.14
+  stop   5: loc=700   change=-6    avail_cap=8    
+           dist from previous: 11.64
+  stop   6: loc=831   change=-11   avail_cap=19   
+           dist from previous: 0.81
+  stop   7: loc=612   change=14    avail_cap=5    
+           dist from previous: 11.78
+  stop   8: loc=265   change=-14   avail_cap=19   
+           dist from previous: 7.91
+  stop   9: loc=612   change=4     avail_cap=15   
+           dist from previous: 7.91
+  stop  10: loc=196   change=8     avail_cap=7    
+           dist from previous: 3.07
+  stop  11: loc=407   change=4     avail_cap=3    
+           dist from previous: 6.90
+  stop  12: loc=441   change=-16   avail_cap=19   
+           dist from previous: 4.02
+  stop  13: loc=247   change=16    avail_cap=3    
+           dist from previous: 5.67
+  stop  14: loc=225   change=-15   avail_cap=18   
+           dist from previous: 4.83
+  stop  15: loc=894   change=5     avail_cap=13   
+           dist from previous: 7.35
+  stop  16: loc=549   change=-4    avail_cap=17   
+           dist from previous: 5.08
+  stop  17: loc=338   change=8     avail_cap=9    
+           dist from previous: 24.54
+  stop  18: loc=511   change=9     avail_cap=0    
+           dist from previous: 4.09
+  stop  19: loc=513   change=-17   avail_cap=17   
+           dist from previous: 5.04
+  stop  20: loc=834   change=7     avail_cap=10   
+           dist from previous: 8.76
+  stop  21: loc=7     change=6     avail_cap=4    
+           dist from previous: 1.80
+  stop  22: loc=233   change=2     avail_cap=2    
+           dist from previous: 1.52
+  stop  23: loc=587   change=-16   avail_cap=18   
+           dist from previous: 3.63
+  stop  24: loc=245   change=2     avail_cap=16   
+           dist from previous: 8.88
+  stop  25: loc=245   change=3     avail_cap=13   
+           dist from previous: 0.00
+  stop  26: loc=227   change=-4    avail_cap=17   
+           dist from previous: 9.98
+  stop  27: loc=381   change=-2    avail_cap=19   
+           dist from previous: 6.07
+  stop  28: loc=867   change=17    avail_cap=2    
+           dist from previous: 14.20
+  stop  29: loc=559   change=-3    avail_cap=5    
+           dist from previous: 1.62
+  stop  30: loc=913   change=-14   avail_cap=19   
+           dist from previous: 8.33
+  stop  31: loc=272   change=19    avail_cap=0    
+           dist from previous: 14.28
+  stop  32: loc=889   change=-19   avail_cap=19   
+           dist from previous: 5.23
+  stop  33: loc=885   change=9     avail_cap=10   
+           dist from previous: 8.54
+  stop  34: loc=585   change=6     avail_cap=4    
+           dist from previous: 16.00
+  stop  35: loc=185   change=-15   avail_cap=19   
+           dist from previous: 18.20
+  stop  36: loc=609   change=19    avail_cap=0    
+           dist from previous: 38.50
+  stop  37: loc=897   change=-13   avail_cap=13   
+           dist from previous: 9.13
+  stop  38: loc=875   change=-7    avail_cap=20   
+           dist from previous: 12.37
+  stop  39: loc=273   change=8     avail_cap=12   
+           dist from previous: 8.84
+  stop  40: loc=675   change=10    avail_cap=2    
+           dist from previous: 4.16
+  stop  41: loc=689   change=2     avail_cap=0    
+           dist from previous: 3.75
+  stop  42: loc=483   change=-19   avail_cap=19   
+           dist from previous: 3.99
+  stop  43: loc=250   change=11    avail_cap=8    
+           dist from previous: 6.32
+  stop  44: loc=870   change=2     avail_cap=6    
+           dist from previous: 3.38
+  stop  45: loc=464   change=-1    avail_cap=7    
+           dist from previous: 9.96
+  stop  46: loc=464   change=-10   avail_cap=17   
+           dist from previous: 0.00
+  stop  47: loc=802   change=16    avail_cap=1    
+           dist from previous: 7.58
+  stop  48: loc=464   change=-5    avail_cap=6    
+           dist from previous: 7.58
+  stop  49: loc=400   change=-9    avail_cap=15   
+           dist from previous: 8.68
+  stop  50: loc=130   change=2     avail_cap=13   
+           dist from previous: 35.91
+  stop  51: loc=566   change=8     avail_cap=5    
+           dist from previous: 5.18
+  stop  52: loc=534   change=-8    avail_cap=13   
+           dist from previous: 12.15
+  stop  53: loc=697   change=2     avail_cap=11   
+           dist from previous: 5.93
+  stop  54: loc=6     change=-6    avail_cap=17   
+           dist from previous: 7.23
+  stop  55: loc=697   change=1     avail_cap=16   
+           dist from previous: 7.23
+  stop  56: loc=697   change=16    avail_cap=0    
+           dist from previous: 0.00
+  stop  57: loc=198   change=-16   avail_cap=16   
+           dist from previous: 0.87
+  stop  58: loc=198   change=-1    avail_cap=17   
+           dist from previous: 0.00
+  stop  59: loc=748   change=17    avail_cap=0    
+           dist from previous: 11.93
+  stop  60: loc=759   change=-16   avail_cap=16   
+           dist from previous: 7.29
+  stop  61: loc=97    change=16    avail_cap=0    
+           dist from previous: 11.65
+  stop  62: loc=215   change=-9    avail_cap=9    
+           dist from previous: 8.53
+  stop  63: loc=307   change=-9    avail_cap=18   
+           dist from previous: 9.95
+  stop  64: loc=130   change=11    avail_cap=7    
+           dist from previous: 8.09
+  stop  65: loc=653   change=7     avail_cap=0    
+           dist from previous: 3.91
+  stop  66: loc=846   change=-16   avail_cap=16   
+           dist from previous: 3.90
+  stop  67: loc=210   change=15    avail_cap=1    
+           dist from previous: 7.30
+  stop  68: loc=920   change=-18   avail_cap=19   
+           dist from previous: 10.61
+  stop  69: loc=259   change=7     avail_cap=12   
+           dist from previous: 23.22
+  stop  70: loc=161   change=7     avail_cap=5    
+           dist from previous: 15.28
+  stop  71: loc=509   change=5     avail_cap=0    
+           dist from previous: 6.24
+  stop  72: loc=598   change=-19   avail_cap=19   
+           dist from previous: 6.24
+  stop  73: loc=516   change=12    avail_cap=7    
+           dist from previous: 17.26
+  stop  74: loc=398   change=-11   avail_cap=18   
+           dist from previous: 10.65
+  stop  75: loc=712   change=2     avail_cap=16   
+           dist from previous: 17.18
+  stop  76: loc=967   change=-2    avail_cap=18   
+           dist from previous: 6.29
+  stop  77: loc=110   change=14    avail_cap=4    
+           dist from previous: 7.60
+  stop  78: loc=402   change=-8    avail_cap=12   
+           dist from previous: 5.33
+  stop  79: loc=967   change=-7    avail_cap=19   
+           dist from previous: 4.58
+  stop  80: loc=843   change=16    avail_cap=3    
+           dist from previous: 10.86
+  stop  81: loc=283   change=-8    avail_cap=11   
+           dist from previous: 7.85
+  stop  82: loc=930   change=-2    avail_cap=13   
+           dist from previous: 1.53
+  stop  83: loc=408   change=-7    avail_cap=20   
+           dist from previous: 4.41
+  stop  84: loc=690   change=17    avail_cap=3    
+           dist from previous: 5.36
+  stop  85: loc=930   change=-16   avail_cap=19   
+           dist from previous: 5.20
+  stop  86: loc=232   change=15    avail_cap=4    
+           dist from previous: 4.29
+  stop  87: loc=283   change=-9    avail_cap=13   
+           dist from previous: 2.82
+  stop  88: loc=565   change=-6    avail_cap=19   
+           dist from previous: 12.04
+  stop  89: loc=816   change=7     avail_cap=12   
+           dist from previous: 7.27
+  stop  90: loc=816   change=5     avail_cap=7    
+           dist from previous: 0.00
+  stop  91: loc=21    change=-5    avail_cap=12   
+           dist from previous: 11.87
+  stop  92: loc=672   change=7     avail_cap=5    
+           dist from previous: 11.74
+  stop  93: loc=419   change=3     avail_cap=2    
+           dist from previous: 1.14
+  stop  94: loc=313   change=-17   avail_cap=19   
+           dist from previous: 4.87
+  stop  95: loc=5     change=13    avail_cap=6    
+           dist from previous: 23.07
+  stop  96: loc=972   change=-2    avail_cap=8    
+           dist from previous: 0.99
+  stop  97: loc=302   change=-6    avail_cap=14   
+           dist from previous: 7.24
+  stop  98: loc=855   change=-5    avail_cap=19   
+           dist from previous: 10.33
+  stop  99: loc=270   change=15    avail_cap=4    
+           dist from previous: 14.71
+  stop 100: loc=804   change=-10   avail_cap=14   
+           dist from previous: 5.09
+  stop 101: loc=11    change=-5    avail_cap=19   
+           dist from previous: 6.16
+  stop 102: loc=242   change=18    avail_cap=1    
+           dist from previous: 9.89
+  stop 103: loc=709   change=-17   avail_cap=18   
+           dist from previous: 2.68
+  stop 104: loc=158   change=6     avail_cap=12   
+           dist from previous: 9.58
+  stop 105: loc=495   change=8     avail_cap=4    
+           dist from previous: 7.68
+  stop 106: loc=737   change=4     avail_cap=0    
+           dist from previous: 9.09
+  stop 107: loc=874   change=-20   avail_cap=20   
+           dist from previous: 2.17
+----------------
+Route 7:
+Vehicle ID: 7
+Capacity: 14
+Vehicle range: 740.42725
+Range left: 0.02727127
+  stop   0: loc=707   change=0     avail_cap=14   
+  stop   1: loc=268   change=14    avail_cap=0    
+           dist from previous: 5.14
+  stop   2: loc=707   change=-14   avail_cap=14   
+           dist from previous: 5.14
+  stop   3: loc=120   change=10    avail_cap=4    
+           dist from previous: 18.55
+  stop   4: loc=406   change=2     avail_cap=2    
+           dist from previous: 8.83
+  stop   5: loc=137   change=1     avail_cap=1    
+           dist from previous: 20.01
+  stop   6: loc=385   change=-13   avail_cap=14   
+           dist from previous: 11.38
+  stop   7: loc=137   change=14    avail_cap=0    
+           dist from previous: 11.38
+  stop   8: loc=809   change=-14   avail_cap=14   
+           dist from previous: 3.83
+  stop   9: loc=137   change=4     avail_cap=10   
+           dist from previous: 3.83
+  stop  10: loc=578   change=2     avail_cap=8    
+           dist from previous: 12.13
+  stop  11: loc=143   change=-6    avail_cap=14   
+           dist from previous: 7.73
+  stop  12: loc=578   change=10    avail_cap=4    
+           dist from previous: 7.73
+  stop  13: loc=962   change=3     avail_cap=1    
+           dist from previous: 13.20
+  stop  14: loc=996   change=1     avail_cap=0    
+           dist from previous: 7.68
+  stop  15: loc=589   change=-14   avail_cap=14   
+           dist from previous: 11.96
+  stop  16: loc=43    change=5     avail_cap=9    
+           dist from previous: 4.49
+  stop  17: loc=299   change=3     avail_cap=6    
+           dist from previous: 3.47
+  stop  18: loc=677   change=6     avail_cap=0    
+           dist from previous: 16.11
+  stop  19: loc=954   change=-14   avail_cap=14   
+           dist from previous: 9.32
+  stop  20: loc=606   change=1     avail_cap=13   
+           dist from previous: 17.84
+  stop  21: loc=281   change=7     avail_cap=6    
+           dist from previous: 1.71
+  stop  22: loc=845   change=6     avail_cap=0    
+           dist from previous: 16.39
+  stop  23: loc=633   change=-14   avail_cap=14   
+           dist from previous: 8.43
+  stop  24: loc=845   change=8     avail_cap=6    
+           dist from previous: 8.43
+  stop  25: loc=223   change=3     avail_cap=3    
+           dist from previous: 7.01
+  stop  26: loc=203   change=3     avail_cap=0    
+           dist from previous: 2.81
+  stop  27: loc=872   change=-14   avail_cap=14   
+           dist from previous: 7.28
+  stop  28: loc=223   change=14    avail_cap=0    
+           dist from previous: 9.69
+  stop  29: loc=880   change=-13   avail_cap=13   
+           dist from previous: 4.28
+  stop  30: loc=262   change=-1    avail_cap=14   
+           dist from previous: 3.27
+  stop  31: loc=203   change=14    avail_cap=0    
+           dist from previous: 3.28
+  stop  32: loc=262   change=-14   avail_cap=14   
+           dist from previous: 3.28
+  stop  33: loc=904   change=14    avail_cap=0    
+           dist from previous: 36.86
+  stop  34: loc=937   change=-5    avail_cap=5    
+           dist from previous: 9.60
+  stop  35: loc=257   change=-9    avail_cap=14   
+           dist from previous: 7.73
+  stop  36: loc=692   change=11    avail_cap=3    
+           dist from previous: 8.51
+  stop  37: loc=263   change=3     avail_cap=0    
+           dist from previous: 11.43
+  stop  38: loc=96    change=-14   avail_cap=14   
+           dist from previous: 8.53
+  stop  39: loc=360   change=1     avail_cap=13   
+           dist from previous: 32.15
+  stop  40: loc=698   change=9     avail_cap=4    
+           dist from previous: 5.99
+  stop  41: loc=765   change=4     avail_cap=0    
+           dist from previous: 7.81
+  stop  42: loc=478   change=-14   avail_cap=14   
+           dist from previous: 5.58
+  stop  43: loc=171   change=10    avail_cap=4    
+           dist from previous: 24.92
+  stop  44: loc=705   change=4     avail_cap=0    
+           dist from previous: 5.06
+  stop  45: loc=548   change=-14   avail_cap=14   
+           dist from previous: 5.25
+  stop  46: loc=171   change=8     avail_cap=6    
+           dist from previous: 9.52
+  stop  47: loc=657   change=-2    avail_cap=8    
+           dist from previous: 7.00
+  stop  48: loc=13    change=-3    avail_cap=11   
+           dist from previous: 11.19
+  stop  49: loc=107   change=9     avail_cap=2    
+           dist from previous: 5.99
+  stop  50: loc=105   change=-2    avail_cap=4    
+           dist from previous: 5.45
+  stop  51: loc=779   change=-4    avail_cap=8    
+           dist from previous: 3.84
+  stop  52: loc=296   change=-3    avail_cap=11   
+           dist from previous: 8.07
+  stop  53: loc=590   change=-3    avail_cap=14   
+           dist from previous: 2.25
+  stop  54: loc=762   change=12    avail_cap=2    
+           dist from previous: 7.92
+  stop  55: loc=798   change=-2    avail_cap=4    
+           dist from previous: 10.35
+  stop  56: loc=548   change=-1    avail_cap=5    
+           dist from previous: 0.55
+  stop  57: loc=304   change=-9    avail_cap=14   
+           dist from previous: 12.11
+  stop  58: loc=981   change=14    avail_cap=0    
+           dist from previous: 17.15
+  stop  59: loc=527   change=-1    avail_cap=1    
+           dist from previous: 4.42
+  stop  60: loc=918   change=-13   avail_cap=14   
+           dist from previous: 15.64
+  stop  61: loc=784   change=14    avail_cap=0    
+           dist from previous: 9.14
+  stop  62: loc=879   change=-10   avail_cap=10   
+           dist from previous: 11.35
+  stop  63: loc=841   change=10    avail_cap=0    
+           dist from previous: 25.65
+  stop  64: loc=56    change=-4    avail_cap=4    
+           dist from previous: 6.16
+  stop  65: loc=15    change=-2    avail_cap=6    
+           dist from previous: 13.26
+  stop  66: loc=35    change=-4    avail_cap=10   
+           dist from previous: 1.97
+  stop  67: loc=35    change=-4    avail_cap=14   
+           dist from previous: 0.00
+  stop  68: loc=274   change=3     avail_cap=11   
+           dist from previous: 14.48
+  stop  69: loc=731   change=6     avail_cap=5    
+           dist from previous: 9.62
+  stop  70: loc=221   change=5     avail_cap=0    
+           dist from previous: 4.86
+  stop  71: loc=921   change=-14   avail_cap=14   
+           dist from previous: 6.03
+  stop  72: loc=719   change=11    avail_cap=3    
+           dist from previous: 21.77
+  stop  73: loc=358   change=-11   avail_cap=14   
+           dist from previous: 18.09
+  stop  74: loc=315   change=14    avail_cap=0    
+           dist from previous: 20.04
+  stop  75: loc=568   change=-8    avail_cap=8    
+           dist from previous: 8.10
+  stop  76: loc=352   change=-6    avail_cap=14   
+           dist from previous: 3.40
+----------------
+Route 8:
+Vehicle ID: 8
+Capacity: 24
+Vehicle range: 854.5739
+Range left: 2.1939526
+  stop   0: loc=605   change=0     avail_cap=24   
+  stop   1: loc=141   change=16    avail_cap=8    
+           dist from previous: 1.89
+  stop   2: loc=267   change=-16   avail_cap=24   
+           dist from previous: 4.18
+  stop   3: loc=533   change=13    avail_cap=11   
+           dist from previous: 11.21
+  stop   4: loc=533   change=3     avail_cap=8    
+           dist from previous: 0.00
+  stop   5: loc=605   change=-3    avail_cap=11   
+           dist from previous: 5.90
+  stop   6: loc=289   change=11    avail_cap=0    
+           dist from previous: 8.92
+  stop   7: loc=956   change=-18   avail_cap=18   
+           dist from previous: 2.48
+  stop   8: loc=774   change=14    avail_cap=4    
+           dist from previous: 2.15
+  stop   9: loc=597   change=-20   avail_cap=24   
+           dist from previous: 7.64
+  stop  10: loc=652   change=11    avail_cap=13   
+           dist from previous: 7.70
+  stop  11: loc=50    change=-8    avail_cap=21   
+           dist from previous: 0.29
+  stop  12: loc=854   change=-3    avail_cap=24   
+           dist from previous: 1.37
+  stop  13: loc=603   change=6     avail_cap=18   
+           dist from previous: 4.46
+  stop  14: loc=649   change=7     avail_cap=11   
+           dist from previous: 4.99
+  stop  15: loc=854   change=-7    avail_cap=18   
+           dist from previous: 7.41
+  stop  16: loc=734   change=11    avail_cap=7    
+           dist from previous: 10.08
+  stop  17: loc=998   change=-17   avail_cap=24   
+           dist from previous: 1.04
+  stop  18: loc=761   change=8     avail_cap=16   
+           dist from previous: 10.40
+  stop  19: loc=761   change=6     avail_cap=10   
+           dist from previous: 0.00
+  stop  20: loc=279   change=-6    avail_cap=16   
+           dist from previous: 3.24
+  stop  21: loc=901   change=12    avail_cap=4    
+           dist from previous: 8.48
+  stop  22: loc=32    change=-15   avail_cap=19   
+           dist from previous: 10.65
+  stop  23: loc=261   change=19    avail_cap=0    
+           dist from previous: 25.16
+  stop  24: loc=717   change=-4    avail_cap=4    
+           dist from previous: 5.06
+  stop  25: loc=844   change=-19   avail_cap=23   
+           dist from previous: 6.34
+  stop  26: loc=269   change=8     avail_cap=15   
+           dist from previous: 9.93
+  stop  27: loc=624   change=7     avail_cap=8    
+           dist from previous: 9.07
+  stop  28: loc=537   change=7     avail_cap=1    
+           dist from previous: 6.03
+  stop  29: loc=191   change=-15   avail_cap=16   
+           dist from previous: 10.26
+  stop  30: loc=103   change=9     avail_cap=7    
+           dist from previous: 8.28
+  stop  31: loc=959   change=-17   avail_cap=24   
+           dist from previous: 7.02
+  stop  32: loc=631   change=12    avail_cap=12   
+           dist from previous: 9.25
+  stop  33: loc=767   change=-9    avail_cap=21   
+           dist from previous: 6.23
+  stop  34: loc=191   change=-1    avail_cap=22   
+           dist from previous: 4.54
+  stop  35: loc=382   change=-2    avail_cap=24   
+           dist from previous: 1.58
+  stop  36: loc=2     change=17    avail_cap=7    
+           dist from previous: 17.42
+  stop  37: loc=249   change=-17   avail_cap=24   
+           dist from previous: 4.70
+  stop  38: loc=895   change=7     avail_cap=17   
+           dist from previous: 9.38
+  stop  39: loc=665   change=2     avail_cap=15   
+           dist from previous: 4.74
+  stop  40: loc=68    change=10    avail_cap=5    
+           dist from previous: 11.35
+  stop  41: loc=382   change=-16   avail_cap=21   
+           dist from previous: 8.53
+  stop  42: loc=321   change=18    avail_cap=3    
+           dist from previous: 14.68
+  stop  43: loc=58    change=-16   avail_cap=19   
+           dist from previous: 3.40
+  stop  44: loc=525   change=17    avail_cap=2    
+           dist from previous: 22.86
+  stop  45: loc=22    change=-10   avail_cap=12   
+           dist from previous: 10.00
+  stop  46: loc=661   change=-10   avail_cap=22   
+           dist from previous: 10.13
+  stop  47: loc=52    change=18    avail_cap=4    
+           dist from previous: 23.54
+  stop  48: loc=556   change=-6    avail_cap=10   
+           dist from previous: 10.32
+  stop  49: loc=71    change=-4    avail_cap=14   
+           dist from previous: 1.17
+  stop  50: loc=284   change=14    avail_cap=0    
+           dist from previous: 2.05
+  stop  51: loc=678   change=-10   avail_cap=10   
+           dist from previous: 14.12
+  stop  52: loc=605   change=-4    avail_cap=14   
+           dist from previous: 5.50
+  stop  53: loc=860   change=-3    avail_cap=17   
+           dist from previous: 19.02
+  stop  54: loc=438   change=17    avail_cap=0    
+           dist from previous: 9.13
+  stop  55: loc=888   change=-10   avail_cap=10   
+           dist from previous: 4.26
+  stop  56: loc=616   change=-10   avail_cap=20   
+           dist from previous: 12.06
+  stop  57: loc=305   change=10    avail_cap=10   
+           dist from previous: 7.24
+  stop  58: loc=214   change=9     avail_cap=1    
+           dist from previous: 4.85
+  stop  59: loc=149   change=-19   avail_cap=20   
+           dist from previous: 2.47
+  stop  60: loc=800   change=19    avail_cap=1    
+           dist from previous: 10.01
+  stop  61: loc=634   change=-17   avail_cap=18   
+           dist from previous: 5.53
+  stop  62: loc=246   change=11    avail_cap=7    
+           dist from previous: 9.14
+  stop  63: loc=180   change=7     avail_cap=0    
+           dist from previous: 2.17
+  stop  64: loc=288   change=-9    avail_cap=9    
+           dist from previous: 15.22
+  stop  65: loc=753   change=-11   avail_cap=20   
+           dist from previous: 5.51
+  stop  66: loc=665   change=15    avail_cap=5    
+           dist from previous: 7.74
+  stop  67: loc=479   change=-11   avail_cap=16   
+           dist from previous: 4.94
+  stop  68: loc=224   change=-4    avail_cap=20   
+           dist from previous: 3.42
+  stop  69: loc=216   change=15    avail_cap=5    
+           dist from previous: 4.27
+  stop  70: loc=903   change=-2    avail_cap=7    
+           dist from previous: 3.79
+  stop  71: loc=715   change=-13   avail_cap=20   
+           dist from previous: 4.91
+  stop  72: loc=808   change=2     avail_cap=18   
+           dist from previous: 18.05
+  stop  73: loc=41    change=-6    avail_cap=24   
+           dist from previous: 2.92
+  stop  74: loc=413   change=4     avail_cap=20   
+           dist from previous: 4.20
+  stop  75: loc=808   change=17    avail_cap=3    
+           dist from previous: 3.32
+  stop  76: loc=237   change=-4    avail_cap=7    
+           dist from previous: 7.39
+  stop  77: loc=676   change=-5    avail_cap=12   
+           dist from previous: 5.61
+  stop  78: loc=465   change=-8    avail_cap=20   
+           dist from previous: 3.62
+  stop  79: loc=905   change=20    avail_cap=0    
+           dist from previous: 17.81
+  stop  80: loc=656   change=-13   avail_cap=13   
+           dist from previous: 2.35
+  stop  81: loc=14    change=-9    avail_cap=22   
+           dist from previous: 11.41
+  stop  82: loc=572   change=-1    avail_cap=23   
+           dist from previous: 2.78
+  stop  83: loc=173   change=17    avail_cap=6    
+           dist from previous: 5.53
+  stop  84: loc=572   change=-13   avail_cap=19   
+           dist from previous: 5.53
+  stop  85: loc=558   change=5     avail_cap=14   
+           dist from previous: 17.17
+  stop  86: loc=614   change=14    avail_cap=0    
+           dist from previous: 3.87
+  stop  87: loc=521   change=-7    avail_cap=7    
+           dist from previous: 5.67
+  stop  88: loc=752   change=-2    avail_cap=9    
+           dist from previous: 9.71
+  stop  89: loc=132   change=-5    avail_cap=14   
+           dist from previous: 9.12
+  stop  90: loc=251   change=2     avail_cap=12   
+           dist from previous: 0.68
+  stop  91: loc=640   change=11    avail_cap=1    
+           dist from previous: 4.10
+  stop  92: loc=421   change=-19   avail_cap=20   
+           dist from previous: 7.01
+  stop  93: loc=399   change=20    avail_cap=0    
+           dist from previous: 18.16
+  stop  94: loc=62    change=-12   avail_cap=12   
+           dist from previous: 4.62
+  stop  95: loc=958   change=-11   avail_cap=23   
+           dist from previous: 2.64
+  stop  96: loc=783   change=17    avail_cap=6    
+           dist from previous: 3.68
+  stop  97: loc=786   change=-7    avail_cap=13   
+           dist from previous: 7.47
+  stop  98: loc=883   change=8     avail_cap=5    
+           dist from previous: 0.81
+  stop  99: loc=543   change=5     avail_cap=0    
+           dist from previous: 4.45
+  stop 100: loc=588   change=-13   avail_cap=13   
+           dist from previous: 5.13
+  stop 101: loc=490   change=-10   avail_cap=23   
+           dist from previous: 1.89
+  stop 102: loc=116   change=19    avail_cap=4    
+           dist from previous: 13.21
+  stop 103: loc=356   change=-15   avail_cap=19   
+           dist from previous: 5.25
+  stop 104: loc=654   change=14    avail_cap=5    
+           dist from previous: 10.49
+  stop 105: loc=19    change=-15   avail_cap=20   
+           dist from previous: 12.74
+  stop 106: loc=851   change=11    avail_cap=9    
+           dist from previous: 7.81
+  stop 107: loc=314   change=2     avail_cap=7    
+           dist from previous: 5.67
+  stop 108: loc=34    change=7     avail_cap=0    
+           dist from previous: 8.70
+  stop 109: loc=154   change=-17   avail_cap=17   
+           dist from previous: 6.66
+  stop 110: loc=848   change=16    avail_cap=1    
+           dist from previous: 13.25
+  stop 111: loc=526   change=-5    avail_cap=6    
+           dist from previous: 2.76
+  stop 112: loc=553   change=-7    avail_cap=13   
+           dist from previous: 7.58
+  stop 113: loc=553   change=-10   avail_cap=23   
+           dist from previous: 0.00
+  stop 114: loc=968   change=7     avail_cap=16   
+           dist from previous: 6.79
+  stop 115: loc=113   change=-7    avail_cap=23   
+           dist from previous: 3.95
+  stop 116: loc=392   change=7     avail_cap=16   
+           dist from previous: 6.05
+  stop 117: loc=575   change=8     avail_cap=8    
+           dist from previous: 5.44
+  stop 118: loc=743   change=-15   avail_cap=23   
+           dist from previous: 6.53
+  stop 119: loc=743   change=-1    avail_cap=24   
+           dist from previous: 0.00
+----------------
+Route 9:
+Vehicle ID: 9
+Capacity: 26
+Vehicle range: 858.9343
+Range left: 1.1245651
+  stop   0: loc=446   change=0     avail_cap=26   
+  stop   1: loc=372   change=20    avail_cap=6    
+           dist from previous: 13.25
+  stop   2: loc=135   change=-5    avail_cap=11   
+           dist from previous: 4.28
+  stop   3: loc=999   change=-13   avail_cap=24   
+           dist from previous: 8.42
+  stop   4: loc=971   change=19    avail_cap=5    
+           dist from previous: 9.07
+  stop   5: loc=999   change=-2    avail_cap=7    
+           dist from previous: 9.07
+  stop   6: loc=446   change=-8    avail_cap=15   
+           dist from previous: 0.96
+  stop   7: loc=978   change=-11   avail_cap=26   
+           dist from previous: 9.11
+  stop   8: loc=866   change=13    avail_cap=13   
+           dist from previous: 4.44
+  stop   9: loc=498   change=6     avail_cap=7    
+           dist from previous: 7.15
+  stop  10: loc=455   change=-19   avail_cap=26   
+           dist from previous: 4.70
+  stop  11: loc=463   change=11    avail_cap=15   
+           dist from previous: 16.73
+  stop  12: loc=131   change=10    avail_cap=5    
+           dist from previous: 9.83
+  stop  13: loc=682   change=-16   avail_cap=21   
+           dist from previous: 7.66
+  stop  14: loc=27    change=3     avail_cap=18   
+           dist from previous: 34.45
+  stop  15: loc=692   change=1     avail_cap=17   
+           dist from previous: 10.20
+  stop  16: loc=123   change=10    avail_cap=7    
+           dist from previous: 6.82
+  stop  17: loc=849   change=-14   avail_cap=21   
+           dist from previous: 2.70
+  stop  18: loc=8     change=7     avail_cap=14   
+           dist from previous: 6.31
+  stop  19: loc=64    change=-7    avail_cap=21   
+           dist from previous: 4.11
+  stop  20: loc=136   change=14    avail_cap=7    
+           dist from previous: 14.04
+  stop  21: loc=452   change=-13   avail_cap=20   
+           dist from previous: 4.55
+  stop  22: loc=838   change=-2    avail_cap=22   
+           dist from previous: 5.94
+  stop  23: loc=673   change=20    avail_cap=2    
+           dist from previous: 8.95
+  stop  24: loc=838   change=-5    avail_cap=7    
+           dist from previous: 8.95
+  stop  25: loc=374   change=-3    avail_cap=10   
+           dist from previous: 2.75
+  stop  26: loc=882   change=-16   avail_cap=26   
+           dist from previous: 5.44
+  stop  27: loc=9     change=6     avail_cap=20   
+           dist from previous: 9.20
+  stop  28: loc=9     change=14    avail_cap=6    
+           dist from previous: 0.00
+  stop  29: loc=348   change=-14   avail_cap=20   
+           dist from previous: 9.14
+  stop  30: loc=348   change=-6    avail_cap=26   
+           dist from previous: 0.00
+  stop  31: loc=547   change=8     avail_cap=18   
+           dist from previous: 5.28
+  stop  32: loc=241   change=8     avail_cap=10   
+           dist from previous: 16.86
+  stop  33: loc=821   change=-16   avail_cap=26   
+           dist from previous: 11.87
+  stop  34: loc=38    change=14    avail_cap=12   
+           dist from previous: 29.30
+  stop  35: loc=583   change=-14   avail_cap=26   
+           dist from previous: 3.45
+  stop  36: loc=86    change=5     avail_cap=21   
+           dist from previous: 2.35
+  stop  37: loc=202   change=-5    avail_cap=26   
+           dist from previous: 7.56
+  stop  38: loc=388   change=18    avail_cap=8    
+           dist from previous: 18.68
+  stop  39: loc=359   change=0     avail_cap=8    
+           dist from previous: 7.19
+  stop  40: loc=948   change=8     avail_cap=0    
+           dist from previous: 10.07
+  stop  41: loc=345   change=-8    avail_cap=8    
+           dist from previous: 7.42
+  stop  42: loc=428   change=-18   avail_cap=26   
+           dist from previous: 5.22
+  stop  43: loc=432   change=19    avail_cap=7    
+           dist from previous: 12.06
+  stop  44: loc=322   change=-3    avail_cap=10   
+           dist from previous: 9.25
+  stop  45: loc=426   change=-7    avail_cap=17   
+           dist from previous: 5.30
+  stop  46: loc=914   change=17    avail_cap=0    
+           dist from previous: 6.55
+  stop  47: loc=812   change=-17   avail_cap=17   
+           dist from previous: 6.47
+  stop  48: loc=77    change=16    avail_cap=1    
+           dist from previous: 0.85
+  stop  49: loc=527   change=-16   avail_cap=17   
+           dist from previous: 4.03
+  stop  50: loc=458   change=-3    avail_cap=20   
+           dist from previous: 16.44
+  stop  51: loc=213   change=17    avail_cap=3    
+           dist from previous: 9.30
+  stop  52: loc=764   change=-16   avail_cap=19   
+           dist from previous: 1.48
+  stop  53: loc=832   change=12    avail_cap=7    
+           dist from previous: 17.15
+  stop  54: loc=832   change=4     avail_cap=3    
+           dist from previous: 0.00
+  stop  55: loc=182   change=-4    avail_cap=7    
+           dist from previous: 4.49
+  stop  56: loc=862   change=-12   avail_cap=19   
+           dist from previous: 3.69
+  stop  57: loc=293   change=9     avail_cap=10   
+           dist from previous: 10.21
+  stop  58: loc=4     change=-8    avail_cap=18   
+           dist from previous: 2.00
+  stop  59: loc=668   change=-3    avail_cap=21   
+           dist from previous: 7.81
+  stop  60: loc=736   change=10    avail_cap=11   
+           dist from previous: 10.56
+  stop  61: loc=626   change=-9    avail_cap=20   
+           dist from previous: 4.87
+  stop  62: loc=577   change=4     avail_cap=16   
+           dist from previous: 2.19
+  stop  63: loc=626   change=-4    avail_cap=20   
+           dist from previous: 2.19
+  stop  64: loc=44    change=13    avail_cap=7    
+           dist from previous: 24.11
+  stop  65: loc=61    change=-13   avail_cap=20   
+           dist from previous: 15.51
+  stop  66: loc=555   change=20    avail_cap=0    
+           dist from previous: 9.52
+  stop  67: loc=378   change=-17   avail_cap=17   
+           dist from previous: 8.06
+  stop  68: loc=57    change=1     avail_cap=16   
+           dist from previous: 8.29
+  stop  69: loc=437   change=2     avail_cap=14   
+           dist from previous: 4.92
+  stop  70: loc=793   change=6     avail_cap=8    
+           dist from previous: 4.44
+  stop  71: loc=352   change=-10   avail_cap=18   
+           dist from previous: 3.35
+  stop  72: loc=57    change=18    avail_cap=0    
+           dist from previous: 8.88
+  stop  73: loc=397   change=-4    avail_cap=4    
+           dist from previous: 4.70
+  stop  74: loc=326   change=-7    avail_cap=11   
+           dist from previous: 6.09
+  stop  75: loc=56    change=-7    avail_cap=18   
+           dist from previous: 6.90
+  stop  76: loc=53    change=18    avail_cap=0    
+           dist from previous: 7.22
+  stop  77: loc=355   change=-12   avail_cap=12   
+           dist from previous: 5.68
+  stop  78: loc=56    change=-6    avail_cap=18   
+           dist from previous: 3.63
+  stop  79: loc=965   change=4     avail_cap=14   
+           dist from previous: 13.64
+  stop  80: loc=487   change=9     avail_cap=5    
+           dist from previous: 2.65
+  stop  81: loc=551   change=4     avail_cap=1    
+           dist from previous: 6.91
+  stop  82: loc=630   change=-17   avail_cap=18   
+           dist from previous: 7.13
+  stop  83: loc=965   change=15    avail_cap=3    
+           dist from previous: 16.03
+  stop  84: loc=440   change=-8    avail_cap=11   
+           dist from previous: 8.17
+  stop  85: loc=529   change=-7    avail_cap=18   
+           dist from previous: 8.72
+  stop  86: loc=813   change=18    avail_cap=0    
+           dist from previous: 3.02
+  stop  87: loc=836   change=-7    avail_cap=7    
+           dist from previous: 9.87
+  stop  88: loc=375   change=-11   avail_cap=18   
+           dist from previous: 3.16
+  stop  89: loc=545   change=18    avail_cap=0    
+           dist from previous: 9.99
+  stop  90: loc=650   change=-17   avail_cap=17   
+           dist from previous: 5.66
+  stop  91: loc=671   change=7     avail_cap=10   
+           dist from previous: 8.33
+  stop  92: loc=916   change=7     avail_cap=3    
+           dist from previous: 2.06
+  stop  93: loc=593   change=-20   avail_cap=23   
+           dist from previous: 1.88
+  stop  94: loc=371   change=18    avail_cap=5    
+           dist from previous: 3.81
+  stop  95: loc=680   change=-9    avail_cap=14   
+           dist from previous: 10.21
+  stop  96: loc=542   change=-3    avail_cap=17   
+           dist from previous: 4.47
+  stop  97: loc=628   change=-6    avail_cap=23   
+           dist from previous: 3.11
+  stop  98: loc=632   change=19    avail_cap=4    
+           dist from previous: 4.95
+  stop  99: loc=266   change=-19   avail_cap=23   
+           dist from previous: 4.04
+  stop 100: loc=178   change=10    avail_cap=13   
+           dist from previous: 14.31
+  stop 101: loc=496   change=6     avail_cap=7    
+           dist from previous: 6.18
+  stop 102: loc=12    change=-19   avail_cap=26   
+           dist from previous: 1.72
+  stop 103: loc=447   change=6     avail_cap=20   
+           dist from previous: 19.67
+  stop 104: loc=580   change=11    avail_cap=9    
+           dist from previous: 8.42
+  stop 105: loc=594   change=-17   avail_cap=26   
+           dist from previous: 4.17
+  stop 106: loc=512   change=19    avail_cap=7    
+           dist from previous: 13.58
+  stop 107: loc=231   change=-5    avail_cap=12   
+           dist from previous: 0.23
+  stop 108: loc=394   change=-12   avail_cap=24   
+           dist from previous: 3.59
+  stop 109: loc=54    change=3     avail_cap=21   
+           dist from previous: 4.11
+  stop 110: loc=55    change=13    avail_cap=8    
+           dist from previous: 2.29
+  stop 111: loc=3     change=-16   avail_cap=24   
+           dist from previous: 2.98
+  stop 112: loc=772   change=17    avail_cap=7    
+           dist from previous: 11.68
+  stop 113: loc=489   change=-19   avail_cap=26   
+           dist from previous: 5.41
+----------------

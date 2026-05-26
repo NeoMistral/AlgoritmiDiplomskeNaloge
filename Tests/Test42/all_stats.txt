@@ -1,0 +1,7 @@
+greedy_vehicle 103 540.49005 41.30µs
+greedy_vehicle_advanced 103 427.52 81.80µs
+greedy_node 103 1027.8899 301.40µs
+node_corrections 103 600.01 322.60µs
+node_corrections_advanced 103 418.7 264.50µs
+ruin_and_recreate_0 103 454.72992 424.50µs
+ruin_and_recreate_100 103 388.72998 15.27ms

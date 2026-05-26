@@ -1,0 +1,96 @@
+=== Solution ===
+Total distance: 454.73
+Cargo moved: 103
+Routes count: 4
+Location quantities left: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -10, -10, -8, -8, -10, -5, -10, -8, -3, -10, -2, -5, -6, -9, -5, -5, -10, -9, -6, -7, -2, -2, -1, -6]
+----------------
+Route 0:
+Vehicle ID: 0
+Capacity: 5
+Vehicle range: 200
+Range left: 138.54001
+  stop   0: loc=2     change=0     avail_cap=5    
+  stop   1: loc=1     change=5     avail_cap=0    
+           dist from previous: 7.35
+  stop   2: loc=27    change=-5    avail_cap=5    
+           dist from previous: 8.60
+  stop   3: loc=7     change=4     avail_cap=1    
+           dist from previous: 15.03
+  stop   4: loc=21    change=-4    avail_cap=5    
+           dist from previous: 30.48
+----------------
+Route 1:
+Vehicle ID: 1
+Capacity: 8
+Vehicle range: 200
+Range left: 129.98001
+  stop   0: loc=8     change=0     avail_cap=8    
+  stop   1: loc=10    change=7     avail_cap=1    
+           dist from previous: 3.61
+  stop   2: loc=37    change=-7    avail_cap=8    
+           dist from previous: 5.39
+  stop   3: loc=8     change=2     avail_cap=6    
+           dist from previous: 2.00
+  stop   4: loc=4     change=4     avail_cap=2    
+           dist from previous: 3.00
+  stop   5: loc=31    change=-6    avail_cap=8    
+           dist from previous: 7.28
+  stop   6: loc=12    change=2     avail_cap=6    
+           dist from previous: 14.07
+  stop   7: loc=17    change=3     avail_cap=3    
+           dist from previous: 23.22
+  stop   8: loc=34    change=-5    avail_cap=8    
+           dist from previous: 11.45
+----------------
+Route 2:
+Vehicle ID: 2
+Capacity: 10
+Vehicle range: 300
+Range left: 152.99002
+  stop   0: loc=16    change=0     avail_cap=10   
+  stop   1: loc=9     change=10    avail_cap=0    
+           dist from previous: 21.61
+  stop   2: loc=26    change=-10   avail_cap=10   
+           dist from previous: 13.60
+  stop   3: loc=11    change=9     avail_cap=1    
+           dist from previous: 11.66
+  stop   4: loc=36    change=-9    avail_cap=10   
+           dist from previous: 20.90
+  stop   5: loc=0     change=8     avail_cap=2    
+           dist from previous: 18.38
+  stop   6: loc=5     change=1     avail_cap=1    
+           dist from previous: 3.32
+  stop   7: loc=30    change=-9    avail_cap=10   
+           dist from previous: 19.05
+  stop   8: loc=5     change=10    avail_cap=0    
+           dist from previous: 19.05
+  stop   9: loc=29    change=-10   avail_cap=10   
+           dist from previous: 19.44
+----------------
+Route 3:
+Vehicle ID: 3
+Capacity: 15
+Vehicle range: 400
+Range left: 223.76004
+  stop   0: loc=24    change=0     avail_cap=15   
+  stop   1: loc=14    change=10    avail_cap=5    
+           dist from previous: 10.39
+  stop   2: loc=15    change=5     avail_cap=0    
+           dist from previous: 12.08
+  stop   3: loc=24    change=-5    avail_cap=5    
+           dist from previous: 22.23
+  stop   4: loc=23    change=-10   avail_cap=15   
+           dist from previous: 15.65
+  stop   5: loc=3     change=10    avail_cap=5    
+           dist from previous: 24.72
+  stop   6: loc=1     change=2     avail_cap=3    
+           dist from previous: 3.32
+  stop   7: loc=39    change=-12   avail_cap=15   
+           dist from previous: 19.70
+  stop   8: loc=2     change=8     avail_cap=7    
+           dist from previous: 24.29
+  stop   9: loc=6     change=3     avail_cap=4    
+           dist from previous: 8.49
+  stop  10: loc=28    change=-11   avail_cap=15   
+           dist from previous: 35.37
+----------------

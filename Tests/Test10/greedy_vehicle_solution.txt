@@ -1,0 +1,52 @@
+=== Solution ===
+Total distance: 272.00
+Cargo moved: 15
+Routes count: 2
+Location quantities left: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+----------------
+Route 0:
+Vehicle ID: 0
+Capacity: 5
+Vehicle range: 200
+Range left: 125.28
+  stop   0: loc=2     change=0     avail_cap=5    
+  stop   1: loc=2     change=3     avail_cap=2    
+           dist from previous: 0.00
+  stop   2: loc=6     change=-3    avail_cap=5    
+           dist from previous: 14.21
+  stop   3: loc=4     change=5     avail_cap=0    
+           dist from previous: 24.37
+  stop   4: loc=5     change=-5    avail_cap=5    
+           dist from previous: 36.14
+----------------
+Route 1:
+Vehicle ID: 1
+Capacity: 8
+Vehicle range: 200
+Range left: 2.720028
+  stop   0: loc=8     change=0     avail_cap=8    
+  stop   1: loc=3     change=2     avail_cap=6    
+           dist from previous: 16.12
+  stop   2: loc=8     change=-2    avail_cap=8    
+           dist from previous: 16.12
+  stop   3: loc=3     change=1     avail_cap=7    
+           dist from previous: 16.12
+  stop   4: loc=9     change=-1    avail_cap=8    
+           dist from previous: 16.43
+  stop   5: loc=3     change=1     avail_cap=7    
+           dist from previous: 16.43
+  stop   6: loc=7     change=-1    avail_cap=8    
+           dist from previous: 41.05
+  stop   7: loc=0     change=1     avail_cap=7    
+           dist from previous: 6.32
+  stop   8: loc=7     change=-1    avail_cap=8    
+           dist from previous: 6.32
+  stop   9: loc=1     change=1     avail_cap=7    
+           dist from previous: 14.14
+  stop  10: loc=7     change=-1    avail_cap=8    
+           dist from previous: 14.14
+  stop  11: loc=1     change=1     avail_cap=7    
+           dist from previous: 14.14
+  stop  12: loc=6     change=-1    avail_cap=8    
+           dist from previous: 19.95
+----------------
