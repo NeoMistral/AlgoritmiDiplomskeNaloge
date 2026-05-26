@@ -1,5 +1,4 @@
 mod algorithms;
-mod app;
 mod data_generation;
 mod objects;
 mod ruin_and_recreate;
@@ -15,14 +14,14 @@ use crate::algorithms::node_corrections::node_corrections;
 use crate::algorithms::node_corrections_advanced::node_corrections_advanced;
 use crate::data_generation::benchmark_problem_generation::generate_benchmark_problems;
 use crate::data_generation::data_generation::{
-    generate_random_problem, BalanceMode, GeneratorConfig, SpatialMode,
+    BalanceMode, GeneratorConfig, SpatialMode, generate_random_problem,
 };
 use crate::data_generation::run_benchmarks::run_benchmarks;
 use crate::objects::problem::Problem;
 use crate::ruin_and_recreate::ruin_and_recreate::ruin_and_recreate;
 use crate::utils::plotting::draw_problem;
-use rand::rngs::StdRng;
 use rand::SeedableRng;
+use rand::rngs::StdRng;
 
 fn main() {
     generate_benchmark_problems("Benchmarks").unwrap();
